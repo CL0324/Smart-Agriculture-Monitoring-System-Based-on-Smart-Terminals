@@ -1,0 +1,379 @@
+###############################################################################
+#                                                                             #
+# IAR C/C++ Compiler V8.10.3.10338/W32 for 8051         26/Nov/2025  17:25:06 #
+# Copyright 2004-2011 IAR Systems AB.                                         #
+#                                                                             #
+#    Core               =  plain                                              #
+#    Code model         =  banked                                             #
+#    Data model         =  large                                              #
+#    Calling convention =  xdata reentrant                                    #
+#    Constant location  =  data_rom                                           #
+#    Dptr setup         =  1,16                                               #
+#    Source file        =  D:\AŒﬁœﬂ¥´∏–Õ¯ºº ı\0AøŒ≥Ã…Ëº∆\Ã·Ωª◊ ¡œ\AÕÍ√¿∞Ê÷«ª€ #
+#                          ≈©“µºÏ≤‚œµÕ≥\ZStack-2.5.1a\Projects\zstack\Samples #
+#                          \SampleApp\Source\SOIL.c                           #
+#    Command line       =  -f D:\AŒﬁœﬂ¥´∏–Õ¯ºº ı\0AøŒ≥Ã…Ëº∆\Ã·Ωª◊ ¡œ\AÕÍ√¿∞Ê÷ #
+#                          «ª€≈©“µºÏ≤‚œµÕ≥\ZStack-2.5.1a\Projects\zstack\Samp #
+#                          les\SampleApp\CC2530DB\..\..\..\Tools\CC2530DB\f8w #
+#                          Coord.cfg (-DCPU32MHZ -DROOT=__near_func           #
+#                          -DMAC_CFG_APP_PENDING_QUEUE=TRUE                   #
+#                          -DMAC_CFG_TX_DATA_MAX=5 -DMAC_CFG_TX_MAX=8         #
+#                          -DMAC_CFG_RX_MAX=5 -DZDO_COORDINATOR -DRTR_NWK)    #
+#                          -f D:\AŒﬁœﬂ¥´∏–Õ¯ºº ı\0AøŒ≥Ã…Ëº∆\Ã·Ωª◊ ¡œ\AÕÍ√¿∞Ê÷ #
+#                          «ª€≈©“µºÏ≤‚œµÕ≥\ZStack-2.5.1a\Projects\zstack\Samp #
+#                          les\SampleApp\CC2530DB\..\..\..\Tools\CC2530DB\f8w #
+#                          Config.cfg (-DZIGBEEPRO -DSECURE=0                 #
+#                          -DZG_SECURE_DYNAMIC=0 -DREFLECTOR                  #
+#                          -DDEFAULT_CHANLIST=0x00000800                      #
+#                          -DZDAPP_CONFIG_PAN_ID=0x1106 -DNWK_START_DELAY=50  #
+#                          -DEXTENDED_JOINING_RANDOM_MASK=0x003F              #
+#                          -DBEACON_REQUEST_DELAY=100                         #
+#                          -DBEACON_REQ_DELAY_MASK=0x00FF                     #
+#                          -DLINK_STATUS_JITTER_MASK=0x007F                   #
+#                          -DROUTE_EXPIRY_TIME=60 -DAPSC_ACK_WAIT_DURATION_PO #
+#                          LLED=3000 -DNWK_INDIRECT_MSG_TIMEOUT=10            #
+#                          -DMAX_RREQ_ENTRIES=8 -DAPSC_MAX_FRAME_RETRIES=2    #
+#                          -DNWK_MAX_DATA_RETRIES=1                           #
+#                          -DMAX_POLL_FAILURE_RETRIES=5 -DMAX_BCAST=9         #
+#                          -DAPS_MAX_GROUPS=16 -DMAX_RTG_ENTRIES=40           #
+#                          -DNWK_MAX_BINDING_ENTRIES=4                        #
+#                          -DMAX_BINDING_CLUSTER_IDS=4 "-DDEFAULT_KEY={0x01,  #
+#                          0x03, 0x05, 0x07, 0x09, 0x0B, 0x0D, 0x0F, 0x00,    #
+#                          0x02, 0x04, 0x06, 0x08, 0x0A, 0x0C, 0x0D}"         #
+#                          -DMAC_MAX_FRAME_SIZE=116                           #
+#                          -DZDNWKMGR_MIN_TRANSMISSIONS=20 "-DCONST=const     #
+#                          __code" -DGENERIC=__generic                        #
+#                          -DRFD_RCVC_ALWAYS_ON=TRUE -DPOLL_RATE=1000         #
+#                          -DQUEUED_POLL_RATE=500 -DRESPONSE_POLL_RATE=500)   #
+#                          -DREJOIN_POLL_RATE=440 D:\AŒﬁœﬂ¥´∏–Õ¯ºº ı\0AøŒ≥Ã…Ë #
+#                          º∆\Ã·Ωª◊ ¡œ\AÕÍ√¿∞Ê÷«ª€≈©“µºÏ≤‚œµÕ≥\ZStack-2.5.1a\ #
+#                          Projects\zstack\Samples\SampleApp\Source\SOIL.c    #
+#                          -D HAL_UART_DMA=2 -D HAL_UART_ISR=1 -D ZTOOL_P1    #
+#                          -D xMT_TASK -D xMT_SYS_FUNC -D xMT_ZDO_FUNC -D     #
+#                          LCD_SUPPORTED=DEBUG -lC D:\AŒﬁœﬂ¥´∏–Õ¯ºº ı\0AøŒ≥Ã… #
+#                          Ëº∆\Ã·Ωª◊ ¡œ\AÕÍ√¿∞Ê÷«ª€≈©“µºÏ≤‚œµÕ≥\ZStack-2.5.1a #
+#                          \Projects\zstack\Samples\SampleApp\CC2530DB\Coordi #
+#                          natorEB\List\ -lA D:\AŒﬁœﬂ¥´∏–Õ¯ºº ı\0AøŒ≥Ã…Ëº∆\Ã· #
+#                          Ωª◊ ¡œ\AÕÍ√¿∞Ê÷«ª€≈©“µºÏ≤‚œµÕ≥\ZStack-2.5.1a\Proje #
+#                          cts\zstack\Samples\SampleApp\CC2530DB\CoordinatorE #
+#                          B\List\ --diag_suppress Pe001,Pa010 -o             #
+#                          D:\AŒﬁœﬂ¥´∏–Õ¯ºº ı\0AøŒ≥Ã…Ëº∆\Ã·Ωª◊ ¡œ\AÕÍ√¿∞Ê÷«ª€ #
+#                          ≈©“µºÏ≤‚œµÕ≥\ZStack-2.5.1a\Projects\zstack\Samples #
+#                          \SampleApp\CC2530DB\CoordinatorEB\Obj\ -e          #
+#                          --no_code_motion --debug --core=plain --dptr=16,1  #
+#                          --data_model=large --code_model=banked             #
+#                          --calling_convention=xdata_reentrant               #
+#                          --place_constants=data_rom --nr_virtual_regs 16    #
+#                          -I D:\AŒﬁœﬂ¥´∏–Õ¯ºº ı\0AøŒ≥Ã…Ëº∆\Ã·Ωª◊ ¡œ\AÕÍ√¿∞Ê÷ #
+#                          «ª€≈©“µºÏ≤‚œµÕ≥\ZStack-2.5.1a\Projects\zstack\Samp #
+#                          les\SampleApp\CC2530DB\ -I                         #
+#                          D:\AŒﬁœﬂ¥´∏–Õ¯ºº ı\0AøŒ≥Ã…Ëº∆\Ã·Ωª◊ ¡œ\AÕÍ√¿∞Ê÷«ª€ #
+#                          ≈©“µºÏ≤‚œµÕ≥\ZStack-2.5.1a\Projects\zstack\Samples #
+#                          \SampleApp\CC2530DB\..\Source\ -I                  #
+#                          D:\AŒﬁœﬂ¥´∏–Õ¯ºº ı\0AøŒ≥Ã…Ëº∆\Ã·Ωª◊ ¡œ\AÕÍ√¿∞Ê÷«ª€ #
+#                          ≈©“µºÏ≤‚œµÕ≥\ZStack-2.5.1a\Projects\zstack\Samples #
+#                          \SampleApp\CC2530DB\..\..\..\ZMain\TI2530DB\ -I    #
+#                          D:\AŒﬁœﬂ¥´∏–Õ¯ºº ı\0AøŒ≥Ã…Ëº∆\Ã·Ωª◊ ¡œ\AÕÍ√¿∞Ê÷«ª€ #
+#                          ≈©“µºÏ≤‚œµÕ≥\ZStack-2.5.1a\Projects\zstack\Samples #
+#                          \SampleApp\CC2530DB\..\..\..\..\..\Components\hal\ #
+#                          include\ -I D:\AŒﬁœﬂ¥´∏–Õ¯ºº ı\0AøŒ≥Ã…Ëº∆\Ã·Ωª◊ ¡œ #
+#                          \AÕÍ√¿∞Ê÷«ª€≈©“µºÏ≤‚œµÕ≥\ZStack-2.5.1a\Projects\zs #
+#                          tack\Samples\SampleApp\CC2530DB\..\..\..\..\..\Com #
+#                          ponents\hal\target\CC2530EB\ -I                    #
+#                          D:\AŒﬁœﬂ¥´∏–Õ¯ºº ı\0AøŒ≥Ã…Ëº∆\Ã·Ωª◊ ¡œ\AÕÍ√¿∞Ê÷«ª€ #
+#                          ≈©“µºÏ≤‚œµÕ≥\ZStack-2.5.1a\Projects\zstack\Samples #
+#                          \SampleApp\CC2530DB\..\..\..\..\..\Components\mac\ #
+#                          include\ -I D:\AŒﬁœﬂ¥´∏–Õ¯ºº ı\0AøŒ≥Ã…Ëº∆\Ã·Ωª◊ ¡œ #
+#                          \AÕÍ√¿∞Ê÷«ª€≈©“µºÏ≤‚œµÕ≥\ZStack-2.5.1a\Projects\zs #
+#                          tack\Samples\SampleApp\CC2530DB\..\..\..\..\..\Com #
+#                          ponents\mac\high_level\ -I                         #
+#                          D:\AŒﬁœﬂ¥´∏–Õ¯ºº ı\0AøŒ≥Ã…Ëº∆\Ã·Ωª◊ ¡œ\AÕÍ√¿∞Ê÷«ª€ #
+#                          ≈©“µºÏ≤‚œµÕ≥\ZStack-2.5.1a\Projects\zstack\Samples #
+#                          \SampleApp\CC2530DB\..\..\..\..\..\Components\mac\ #
+#                          low_level\srf04\ -I D:\AŒﬁœﬂ¥´∏–Õ¯ºº ı\0AøŒ≥Ã…Ëº∆\ #
+#                          Ã·Ωª◊ ¡œ\AÕÍ√¿∞Ê÷«ª€≈©“µºÏ≤‚œµÕ≥\ZStack-2.5.1a\Pro #
+#                          jects\zstack\Samples\SampleApp\CC2530DB\..\..\..\. #
+#                          .\..\Components\mac\low_level\srf04\single_chip\   #
+#                          -I D:\AŒﬁœﬂ¥´∏–Õ¯ºº ı\0AøŒ≥Ã…Ëº∆\Ã·Ωª◊ ¡œ\AÕÍ√¿∞Ê÷ #
+#                          «ª€≈©“µºÏ≤‚œµÕ≥\ZStack-2.5.1a\Projects\zstack\Samp #
+#                          les\SampleApp\CC2530DB\..\..\..\..\..\Components\m #
+#                          t\ -I D:\AŒﬁœﬂ¥´∏–Õ¯ºº ı\0AøŒ≥Ã…Ëº∆\Ã·Ωª◊ ¡œ\AÕÍ√¿ #
+#                          ∞Ê÷«ª€≈©“µºÏ≤‚œµÕ≥\ZStack-2.5.1a\Projects\zstack\S #
+#                          amples\SampleApp\CC2530DB\..\..\..\..\..\Component #
+#                          s\osal\include\ -I D:\AŒﬁœﬂ¥´∏–Õ¯ºº ı\0AøŒ≥Ã…Ëº∆\Ã #
+#                          ·Ωª◊ ¡œ\AÕÍ√¿∞Ê÷«ª€≈©“µºÏ≤‚œµÕ≥\ZStack-2.5.1a\Proj #
+#                          ects\zstack\Samples\SampleApp\CC2530DB\..\..\..\.. #
+#                          \..\Components\services\saddr\ -I                  #
+#                          D:\AŒﬁœﬂ¥´∏–Õ¯ºº ı\0AøŒ≥Ã…Ëº∆\Ã·Ωª◊ ¡œ\AÕÍ√¿∞Ê÷«ª€ #
+#                          ≈©“µºÏ≤‚œµÕ≥\ZStack-2.5.1a\Projects\zstack\Samples #
+#                          \SampleApp\CC2530DB\..\..\..\..\..\Components\serv #
+#                          ices\sdata\ -I D:\AŒﬁœﬂ¥´∏–Õ¯ºº ı\0AøŒ≥Ã…Ëº∆\Ã·Ωª◊ #
+#                           ¡œ\AÕÍ√¿∞Ê÷«ª€≈©“µºÏ≤‚œµÕ≥\ZStack-2.5.1a\Projects #
+#                          \zstack\Samples\SampleApp\CC2530DB\..\..\..\..\..\ #
+#                          Components\stack\af\ -I D:\AŒﬁœﬂ¥´∏–Õ¯ºº ı\0AøŒ≥Ã… #
+#                          Ëº∆\Ã·Ωª◊ ¡œ\AÕÍ√¿∞Ê÷«ª€≈©“µºÏ≤‚œµÕ≥\ZStack-2.5.1a #
+#                          \Projects\zstack\Samples\SampleApp\CC2530DB\..\..\ #
+#                          ..\..\..\Components\stack\nwk\ -I                  #
+#                          D:\AŒﬁœﬂ¥´∏–Õ¯ºº ı\0AøŒ≥Ã…Ëº∆\Ã·Ωª◊ ¡œ\AÕÍ√¿∞Ê÷«ª€ #
+#                          ≈©“µºÏ≤‚œµÕ≥\ZStack-2.5.1a\Projects\zstack\Samples #
+#                          \SampleApp\CC2530DB\..\..\..\..\..\Components\stac #
+#                          k\sapi\ -I D:\AŒﬁœﬂ¥´∏–Õ¯ºº ı\0AøŒ≥Ã…Ëº∆\Ã·Ωª◊ ¡œ\ #
+#                          AÕÍ√¿∞Ê÷«ª€≈©“µºÏ≤‚œµÕ≥\ZStack-2.5.1a\Projects\zst #
+#                          ack\Samples\SampleApp\CC2530DB\..\..\..\..\..\Comp #
+#                          onents\stack\sec\ -I D:\AŒﬁœﬂ¥´∏–Õ¯ºº ı\0AøŒ≥Ã…Ëº∆ #
+#                          \Ã·Ωª◊ ¡œ\AÕÍ√¿∞Ê÷«ª€≈©“µºÏ≤‚œµÕ≥\ZStack-2.5.1a\Pr #
+#                          ojects\zstack\Samples\SampleApp\CC2530DB\..\..\..\ #
+#                          ..\..\Components\stack\sys\ -I                     #
+#                          D:\AŒﬁœﬂ¥´∏–Õ¯ºº ı\0AøŒ≥Ã…Ëº∆\Ã·Ωª◊ ¡œ\AÕÍ√¿∞Ê÷«ª€ #
+#                          ≈©“µºÏ≤‚œµÕ≥\ZStack-2.5.1a\Projects\zstack\Samples #
+#                          \SampleApp\CC2530DB\..\..\..\..\..\Components\stac #
+#                          k\zdo\ -I D:\AŒﬁœﬂ¥´∏–Õ¯ºº ı\0AøŒ≥Ã…Ëº∆\Ã·Ωª◊ ¡œ\A #
+#                          ÕÍ√¿∞Ê÷«ª€≈©“µºÏ≤‚œµÕ≥\ZStack-2.5.1a\Projects\zsta #
+#                          ck\Samples\SampleApp\CC2530DB\..\..\..\..\..\Compo #
+#                          nents\zmac\ -I D:\AŒﬁœﬂ¥´∏–Õ¯ºº ı\0AøŒ≥Ã…Ëº∆\Ã·Ωª◊ #
+#                           ¡œ\AÕÍ√¿∞Ê÷«ª€≈©“µºÏ≤‚œµÕ≥\ZStack-2.5.1a\Projects #
+#                          \zstack\Samples\SampleApp\CC2530DB\..\..\..\..\..\ #
+#                          Components\zmac\f8w\ -Ohz --require_prototypes     #
+#    List file          =  D:\AŒﬁœﬂ¥´∏–Õ¯ºº ı\0AøŒ≥Ã…Ëº∆\Ã·Ωª◊ ¡œ\AÕÍ√¿∞Ê÷«ª€ #
+#                          ≈©“µºÏ≤‚œµÕ≥\ZStack-2.5.1a\Projects\zstack\Samples #
+#                          \SampleApp\CC2530DB\CoordinatorEB\List\SOIL.lst    #
+#    Object file        =  D:\AŒﬁœﬂ¥´∏–Õ¯ºº ı\0AøŒ≥Ã…Ëº∆\Ã·Ωª◊ ¡œ\AÕÍ√¿∞Ê÷«ª€ #
+#                          ≈©“µºÏ≤‚œµÕ≥\ZStack-2.5.1a\Projects\zstack\Samples #
+#                          \SampleApp\CC2530DB\CoordinatorEB\Obj\SOIL.r51     #
+#                                                                             #
+#                                                                             #
+###############################################################################
+
+D:\AŒﬁœﬂ¥´∏–Õ¯ºº ı\0AøŒ≥Ã…Ëº∆\Ã·Ωª◊ ¡œ\AÕÍ√¿∞Ê÷«ª€≈©“µºÏ≤‚œµÕ≥\ZStack-2.5.1a\Projects\zstack\Samples\SampleApp\Source\SOIL.c
+      1          #include <ioCC2530.h>
+
+   \                                 In  segment SFR_AN, at 0xb4
+   \   unsigned char volatile __sfr ADCCON1
+   \                     ADCCON1:
+   \   000000                DS 1
+
+   \                                 In  segment SFR_AN, at 0xb5
+   \   unsigned char volatile __sfr ADCCON2
+   \                     ADCCON2:
+   \   000000                DS 1
+
+   \                                 In  segment SFR_AN, at 0xb6
+   \   unsigned char volatile __sfr ADCCON3
+   \                     ADCCON3:
+   \   000000                DS 1
+
+   \                                 In  segment SFR_AN, at 0xba
+   \   unsigned char volatile __sfr ADCL
+   \                     ADCL:
+   \   000000                DS 1
+
+   \                                 In  segment SFR_AN, at 0xbb
+   \   unsigned char volatile __sfr ADCH
+   \                     ADCH:
+   \   000000                DS 1
+
+   \                                 In  segment SFR_AN, at 0xf2
+   \   unsigned char volatile __sfr ADCCFG
+   \                     ADCCFG:
+   \   000000                DS 1
+
+   \                                 In  segment SFR_AN, at 0xf2
+   \   unsigned char volatile __sfr APCFG
+   \                     APCFG:
+   \   000000                DS 1
+
+   \                                 In  segment SFR_AN, at 0xf3
+   \   unsigned char volatile __sfr P0SEL
+   \                     P0SEL:
+   \   000000                DS 1
+
+   \                                 In  segment SFR_AN, at 0xfd
+   \   unsigned char volatile __sfr P0DIR
+   \                     P0DIR:
+   \   000000                DS 1
+      2          #include "OnBoard.h"
+      3          #include "SOIL.h"
+      4          
+      5          // Õ¡»¿ ™∂»¥´∏–∆˜≥ı ºªØ£® π”√P0.6“˝Ω≈£©
+
+   \                                 In  segment BANKED_CODE, align 1, keep-with-next
+      6          void SoilMoisture_Init(void)
+   \                     SoilMoisture_Init:
+      7          {
+   \   000000                ; Saved register size: 0
+   \   000000                ; Auto size: 0
+      8          // 1. ≈‰÷√IOø⁄
+      9              P0SEL |= 0x40;     // P0.6◊˜Œ™Õ‚…Ëπ¶ƒ‹(ADC)
+   \   000000   43F340       ORL     0xf3,#0x40
+     10              P0DIR &= ~0x40;    // »∑±£…Ë÷√Œ™ ‰»Î
+   \   000003   53FDBF       ANL     0xfd,#0xbf
+     11              APCFG |= 0x40;     //  πƒ‹P0.6ƒ£ƒ‚π¶ƒ‹
+   \   000006   43F240       ORL     0xf2,#0x40
+     12              
+     13              // 2. ÕÍ’˚≈‰÷√ADC
+     14              ADCCFG |= 0x40;    // ≈‰÷√P0.6Œ™ADC ‰»Î
+   \   000009   43F240       ORL     0xf2,#0x40
+     15              
+     16              // 3. ≈‰÷√ADCøÿ÷∆ºƒ¥Ê∆˜
+     17              ADCCON1 = 0x30;    // STOPƒ£ Ω£¨ ÷∂Ø∆Ù∂Ø
+   \   00000C   75B430       MOV     0xb4,#0x30
+     18              ADCCON2 = 0x00;    // ≤ª π”√DMA
+   \   00000F   75B500       MOV     0xb5,#0x0
+     19              ADCCON3 = 0xB6;    // AVDD5≤ŒøºµÁ—π, 12Œª∑÷±Ê¬ , Õ®µ¿6(P0.6)
+   \   000012   75B6B6       MOV     0xb6,#-0x4a
+     20          }
+   \   000015   02....       LJMP    ?BRET
+   \   000018                REQUIRE P0SEL
+   \   000018                REQUIRE P0DIR
+   \   000018                REQUIRE APCFG
+   \   000018                REQUIRE ADCCFG
+   \   000018                REQUIRE ADCCON1
+   \   000018                REQUIRE ADCCON2
+   \   000018                REQUIRE ADCCON3
+     21          
+     22          // ∂¡»°Õ¡»¿ ™∂»∞Ÿ∑÷±»£®0-100%£©
+
+   \                                 In  segment BANKED_CODE, align 1, keep-with-next
+     23          uint8 SoilMoisture_Read_Percentage(void)
+   \                     SoilMoisture_Read_Percentage:
+     24          {
+   \   000000   74F4         MOV     A,#-0xc
+   \   000002   12....       LCALL   ?BANKED_ENTER_XDATA
+   \   000005                ; Saved register size: 12
+   \   000005                ; Auto size: 0
+     25               uint16 adc_value;
+     26              
+     27              // ∆Ù∂ØADC◊™ªª
+     28              ADCCON3 = 0xB6;    // AVDD5≤ŒøºµÁ—π, 12Œª∑÷±Ê¬ , Õ®µ¿6(P0.6)
+   \   000005   75B6B6       MOV     0xb6,#-0x4a
+     29              ADCCON1 |= 0x40;   // ∆Ù∂Ø◊™ªª (START)
+   \   000008   43B440       ORL     0xb4,#0x40
+     30              
+     31              // µ»¥˝◊™ªªÕÍ≥… - ÷ÿ“™£°
+     32              while (!(ADCCON1 & 0x80)); // µ»¥˝EOCŒª±‰Œ™1
+   \                     ??SoilMoisture_Read_Percentage_0:
+   \   00000B   E5B4         MOV     A,0xb4
+   \   00000D   A2E7         MOV     C,0xE0 /* A   */.7
+   \   00000F   50FA         JNC     ??SoilMoisture_Read_Percentage_0
+     33              
+     34              // ∂¡»°12ŒªADC÷µ
+     35              adc_value = ADCL;
+   \   000011   E5BA         MOV     A,0xba
+   \   000013   F5..         MOV     ?V0 + 2,A
+     36              adc_value |= (uint16)(ADCH & 0x0F) << 8; // ADCH÷ª”–µÕ4Œª”––ß
+     37              
+     38              // ◊™ªªŒ™0-1023∑∂Œß£®12Œª◊™10Œª£©
+     39              adc_value = adc_value >> 2;
+   \   000015   E5BB         MOV     A,0xbb
+   \   000017   540F         ANL     A,#0xf
+   \   000019   F9           MOV     R1,A
+   \   00001A   E5..         MOV     A,?V0 + 2
+   \   00001C   F5..         MOV     ?V0 + 0,A
+   \   00001E   E9           MOV     A,R1
+   \   00001F   F5..         MOV     ?V0 + 1,A
+   \   000021   7402         MOV     A,#0x2
+   \   000023   78..         MOV     R0,#?V0 + 0
+   \   000025   12....       LCALL   ?US_SHR
+   \   000028   A8..         MOV     R0,?V0 + 0
+   \   00002A   A9..         MOV     R1,?V0 + 1
+     40              
+     41              
+     42              // Õ¡»¿ ™∂»”≥…‰£∫ADC÷µ‘Ω∏ﬂ£¨ ™∂»‘ΩµÕ
+     43              if (adc_value >= 1023) return 0;
+   \   00002C   C3           CLR     C
+   \   00002D   E8           MOV     A,R0
+   \   00002E   94FF         SUBB    A,#-0x1
+   \   000030   E9           MOV     A,R1
+   \   000031   9403         SUBB    A,#0x3
+   \   000033   4004         JC      ??SoilMoisture_Read_Percentage_1
+   \   000035   7900         MOV     R1,#0x0
+   \   000037   8029         SJMP    ??SoilMoisture_Read_Percentage_2
+     44              if (adc_value <= 0) return 100;
+   \                     ??SoilMoisture_Read_Percentage_1:
+   \   000039   E8           MOV     A,R0
+   \   00003A   49           ORL     A,R1
+   \   00003B   7004         JNZ     ??SoilMoisture_Read_Percentage_3
+   \   00003D   7964         MOV     R1,#0x64
+   \   00003F   8021         SJMP    ??SoilMoisture_Read_Percentage_2
+     45              
+     46              uint8 moisture = (1023 - adc_value) * 100 / 1023;
+     47              
+     48              return moisture;
+   \                     ??SoilMoisture_Read_Percentage_3:
+   \   000041   74FF         MOV     A,#-0x1
+   \   000043   C3           CLR     C
+   \   000044   98           SUBB    A,R0
+   \   000045   F8           MOV     R0,A
+   \   000046   7403         MOV     A,#0x3
+   \   000048   99           SUBB    A,R1
+   \   000049   F9           MOV     R1,A
+   \   00004A   E8           MOV     A,R0
+   \   00004B   75F064       MOV     B,#0x64
+   \   00004E   A4           MUL     AB
+   \   00004F   F8           MOV     R0,A
+   \   000050   AAF0         MOV     R2,B
+   \   000052   75F064       MOV     B,#0x64
+   \   000055   E9           MOV     A,R1
+   \   000056   A4           MUL     AB
+   \   000057   2A           ADD     A,R2
+   \   000058   F9           MOV     R1,A
+   \   000059   7AFF         MOV     R2,#-0x1
+   \   00005B   7B03         MOV     R3,#0x3
+   \   00005D   12....       LCALL   ?US_DIV_MOD
+   \   000060   E8           MOV     A,R0
+   \   000061   F9           MOV     R1,A
+   \                     ??SoilMoisture_Read_Percentage_2:
+   \   000062   7F04         MOV     R7,#0x4
+   \   000064   02....       LJMP    ?BANKED_LEAVE_XDATA
+   \   000067                REQUIRE ADCCON3
+   \   000067                REQUIRE ADCCON1
+   \   000067                REQUIRE ADCL
+   \   000067                REQUIRE ADCH
+     49          }
+
+   \                                 In  segment BANK_RELAYS, align 1
+   \                     ??SoilMoisture_Init?relay:
+   \   000000   12....       LCALL   ?BDISPATCH
+   \   000003   ......       DC24    SoilMoisture_Init
+
+   \                                 In  segment BANK_RELAYS, align 1
+   \                     ??SoilMoisture_Read_Percentage?relay:
+   \   000000   12....       LCALL   ?BDISPATCH
+   \   000003   ......       DC24    SoilMoisture_Read_Percentage
+
+   Maximum stack usage in bytes:
+
+     Function                     ISTACK PSTACK XSTACK
+     --------                     ------ ------ ------
+     SoilMoisture_Init                0      0      0
+     SoilMoisture_Read_Percentage     0      0     12
+
+
+   Segment part sizes:
+
+     Function/Label                       Bytes
+     --------------                       -----
+     ADCCON1                                 1
+     ADCCON2                                 1
+     ADCCON3                                 1
+     ADCL                                    1
+     ADCH                                    1
+     ADCCFG                                  1
+     APCFG                                   1
+     P0SEL                                   1
+     P0DIR                                   1
+     SoilMoisture_Init                      24
+     SoilMoisture_Read_Percentage          103
+     ??SoilMoisture_Init?relay               6
+     ??SoilMoisture_Read_Percentage?relay    6
+
+ 
+ 127 bytes in segment BANKED_CODE
+  12 bytes in segment BANK_RELAYS
+   9 bytes in segment SFR_AN
+ 
+ 139 bytes of CODE memory
+   0 bytes of DATA memory (+ 9 bytes shared)
+
+Errors: none
+Warnings: none

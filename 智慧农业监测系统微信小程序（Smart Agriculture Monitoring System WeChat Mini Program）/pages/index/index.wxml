@@ -1,0 +1,114 @@
+<view class="container">
+  <!-- 顶部状态栏 -->
+  <view class="status-bar">
+    <view class="time-display">
+      <text class="current-time">{{current_time}}</text>
+    </view>
+    <view class="coordinator-status {{coordinator_online ? 'online' : 'offline'}}">
+      <view class="coordinator-indicator"></view>
+      <text class="coordinator-text">协调器: {{coordinator_online ? '在线' : '掉线'}}</text>
+    </view>
+  </view>
+
+  <!-- 标题 -->
+  <view class="header">
+    <text class="title">环境监测系统</text>
+    <text class="subtitle">实时监测环境数据</text>
+  </view>
+
+  <!-- 设备状态显示 -->
+  <view class="device-status-container">
+    <view class="device-status {{th_online ? 'online' : 'offline'}}">
+      <view class="status-indicator"></view>
+      <text class="status-text">温湿度终端: {{th_online ? '在线' : '离线'}}</text>
+      <view class="status-icon {{th_online ? 'online-icon' : 'offline-icon'}}"></view>
+    </view>
+    <view class="device-status {{s_online ? 'online' : 'offline'}}">
+      <view class="status-indicator"></view>
+      <text class="status-text">土壤终端: {{s_online ? '在线' : '离线'}}</text>
+      <view class="status-icon {{s_online ? 'online-icon' : 'offline-icon'}}"></view>
+    </view>
+  </view>
+
+  <!-- 数据卡片区域 - 紧凑布局 -->
+  <view class="compact-cards-container">
+    <!-- 温度卡片 -->
+    <view class="compact-data-card temperature">
+      <view class="card-header">
+        <view class="compact-icon-container">
+          <view class="compact-icon temperature-icon"></view>
+        </view>
+        <text class="compact-card-title">温度</text>
+      </view>
+      <view class="card-content">
+        <text class="compact-data-value">{{temperature}}</text>
+        <text class="compact-data-unit">°C</text>
+      </view>
+      <view class="card-footer">
+        <text class="compact-update-time">{{temperature_time}}</text>
+      </view>
+    </view>
+
+    <!-- 湿度卡片 -->
+    <view class="compact-data-card humidity">
+      <view class="card-header">
+        <view class="compact-icon-container">
+          <view class="compact-icon humidity-icon"></view>
+        </view>
+        <text class="compact-card-title">湿度</text>
+      </view>
+      <view class="card-content">
+        <text class="compact-data-value">{{humidity}}</text>
+        <text class="compact-data-unit">%</text>
+      </view>
+      <view class="card-footer">
+        <text class="compact-update-time">{{humidity_time}}</text>
+      </view>
+    </view>
+
+    <!-- 土壤湿度卡片 -->
+    <view class="compact-data-card soil">
+      <view class="card-header">
+        <view class="compact-icon-container">
+          <view class="compact-icon soil-icon"></view>
+        </view>
+        <text class="compact-card-title">土壤湿度</text>
+      </view>
+      <view class="card-content">
+        <text class="compact-data-value">{{soilMoisture}}</text>
+        <text class="compact-data-unit">%</text>
+      </view>
+      <view class="card-footer">
+        <text class="compact-update-time">{{soil_time}}</text>
+        <text class="compact-soil-description">{{getSoilDescription(soilMoisture)}}</text>
+      </view>
+    </view>
+  </view>
+
+  <!-- 刷新控制区域 -->
+  <view class="refresh-controls">
+    <button class="manual-refresh-btn {{manual_loading ? 'loading' : ''}}" bindtap="manualRefresh" disabled="{{manual_loading}}">
+      <text class="btn-text">{{manual_loading ? '刷新中...' : '立即刷新'}}</text>
+      <view class="refresh-icon {{manual_loading ? 'spinning' : ''}}"></view>
+    </button>
+    
+    <view class="auto-refresh-control">
+      <text class="control-label">自动刷新</text>
+      <switch class="auto-refresh-switch" checked="{{auto_refresh}}" bindchange="toggleAutoRefresh" color="#4CAF50" />
+      <text class="refresh-interval">{{auto_refresh ? '5秒' : '已关闭'}}</text>
+    </view>
+  </view>
+
+  <!-- 最后更新时间 -->
+  <view class="last-update-section">
+    <text class="last-update-text">最后数据更新: {{last_update_time}}</text>
+  </view>
+
+  <!-- 操作说明 -->
+  <view class="instructions">
+    <text class="instructions-title">操作说明</text>
+    <text class="instructions-text">• 开启"自动刷新"后，系统每5秒自动更新数据</text>
+    <text class="instructions-text">• 点击"立即刷新"可手动获取最新数据</text>
+    <text class="instructions-text">• 数据超过30秒未更新将显示协调器掉线</text>
+  </view>
+</view>

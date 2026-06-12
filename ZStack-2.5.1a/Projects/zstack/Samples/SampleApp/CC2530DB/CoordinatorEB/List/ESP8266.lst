@@ -1,0 +1,1668 @@
+###############################################################################
+#                                                                             #
+# IAR C/C++ Compiler V8.10.3.10338/W32 for 8051         26/Nov/2025  17:25:04 #
+# Copyright 2004-2011 IAR Systems AB.                                         #
+#                                                                             #
+#    Core               =  plain                                              #
+#    Code model         =  banked                                             #
+#    Data model         =  large                                              #
+#    Calling convention =  xdata reentrant                                    #
+#    Constant location  =  data_rom                                           #
+#    Dptr setup         =  1,16                                               #
+#    Source file        =  D:\AŒﬁœﬂ¥´∏–Õ¯ºº ı\0AøŒ≥Ã…Ëº∆\Ã·Ωª◊ ¡œ\AÕÍ√¿∞Ê÷«ª€ #
+#                          ≈©“µºÏ≤‚œµÕ≥\ZStack-2.5.1a\Projects\zstack\Samples #
+#                          \SampleApp\Source\ESP8266.c                        #
+#    Command line       =  -f D:\AŒﬁœﬂ¥´∏–Õ¯ºº ı\0AøŒ≥Ã…Ëº∆\Ã·Ωª◊ ¡œ\AÕÍ√¿∞Ê÷ #
+#                          «ª€≈©“µºÏ≤‚œµÕ≥\ZStack-2.5.1a\Projects\zstack\Samp #
+#                          les\SampleApp\CC2530DB\..\..\..\Tools\CC2530DB\f8w #
+#                          Coord.cfg (-DCPU32MHZ -DROOT=__near_func           #
+#                          -DMAC_CFG_APP_PENDING_QUEUE=TRUE                   #
+#                          -DMAC_CFG_TX_DATA_MAX=5 -DMAC_CFG_TX_MAX=8         #
+#                          -DMAC_CFG_RX_MAX=5 -DZDO_COORDINATOR -DRTR_NWK)    #
+#                          -f D:\AŒﬁœﬂ¥´∏–Õ¯ºº ı\0AøŒ≥Ã…Ëº∆\Ã·Ωª◊ ¡œ\AÕÍ√¿∞Ê÷ #
+#                          «ª€≈©“µºÏ≤‚œµÕ≥\ZStack-2.5.1a\Projects\zstack\Samp #
+#                          les\SampleApp\CC2530DB\..\..\..\Tools\CC2530DB\f8w #
+#                          Config.cfg (-DZIGBEEPRO -DSECURE=0                 #
+#                          -DZG_SECURE_DYNAMIC=0 -DREFLECTOR                  #
+#                          -DDEFAULT_CHANLIST=0x00000800                      #
+#                          -DZDAPP_CONFIG_PAN_ID=0x1106 -DNWK_START_DELAY=50  #
+#                          -DEXTENDED_JOINING_RANDOM_MASK=0x003F              #
+#                          -DBEACON_REQUEST_DELAY=100                         #
+#                          -DBEACON_REQ_DELAY_MASK=0x00FF                     #
+#                          -DLINK_STATUS_JITTER_MASK=0x007F                   #
+#                          -DROUTE_EXPIRY_TIME=60 -DAPSC_ACK_WAIT_DURATION_PO #
+#                          LLED=3000 -DNWK_INDIRECT_MSG_TIMEOUT=10            #
+#                          -DMAX_RREQ_ENTRIES=8 -DAPSC_MAX_FRAME_RETRIES=2    #
+#                          -DNWK_MAX_DATA_RETRIES=1                           #
+#                          -DMAX_POLL_FAILURE_RETRIES=5 -DMAX_BCAST=9         #
+#                          -DAPS_MAX_GROUPS=16 -DMAX_RTG_ENTRIES=40           #
+#                          -DNWK_MAX_BINDING_ENTRIES=4                        #
+#                          -DMAX_BINDING_CLUSTER_IDS=4 "-DDEFAULT_KEY={0x01,  #
+#                          0x03, 0x05, 0x07, 0x09, 0x0B, 0x0D, 0x0F, 0x00,    #
+#                          0x02, 0x04, 0x06, 0x08, 0x0A, 0x0C, 0x0D}"         #
+#                          -DMAC_MAX_FRAME_SIZE=116                           #
+#                          -DZDNWKMGR_MIN_TRANSMISSIONS=20 "-DCONST=const     #
+#                          __code" -DGENERIC=__generic                        #
+#                          -DRFD_RCVC_ALWAYS_ON=TRUE -DPOLL_RATE=1000         #
+#                          -DQUEUED_POLL_RATE=500 -DRESPONSE_POLL_RATE=500)   #
+#                          -DREJOIN_POLL_RATE=440 D:\AŒﬁœﬂ¥´∏–Õ¯ºº ı\0AøŒ≥Ã…Ë #
+#                          º∆\Ã·Ωª◊ ¡œ\AÕÍ√¿∞Ê÷«ª€≈©“µºÏ≤‚œµÕ≥\ZStack-2.5.1a\ #
+#                          Projects\zstack\Samples\SampleApp\Source\ESP8266.c #
+#                           -D HAL_UART_DMA=2 -D HAL_UART_ISR=1 -D ZTOOL_P1   #
+#                          -D xMT_TASK -D xMT_SYS_FUNC -D xMT_ZDO_FUNC -D     #
+#                          LCD_SUPPORTED=DEBUG -lC D:\AŒﬁœﬂ¥´∏–Õ¯ºº ı\0AøŒ≥Ã… #
+#                          Ëº∆\Ã·Ωª◊ ¡œ\AÕÍ√¿∞Ê÷«ª€≈©“µºÏ≤‚œµÕ≥\ZStack-2.5.1a #
+#                          \Projects\zstack\Samples\SampleApp\CC2530DB\Coordi #
+#                          natorEB\List\ -lA D:\AŒﬁœﬂ¥´∏–Õ¯ºº ı\0AøŒ≥Ã…Ëº∆\Ã· #
+#                          Ωª◊ ¡œ\AÕÍ√¿∞Ê÷«ª€≈©“µºÏ≤‚œµÕ≥\ZStack-2.5.1a\Proje #
+#                          cts\zstack\Samples\SampleApp\CC2530DB\CoordinatorE #
+#                          B\List\ --diag_suppress Pe001,Pa010 -o             #
+#                          D:\AŒﬁœﬂ¥´∏–Õ¯ºº ı\0AøŒ≥Ã…Ëº∆\Ã·Ωª◊ ¡œ\AÕÍ√¿∞Ê÷«ª€ #
+#                          ≈©“µºÏ≤‚œµÕ≥\ZStack-2.5.1a\Projects\zstack\Samples #
+#                          \SampleApp\CC2530DB\CoordinatorEB\Obj\ -e          #
+#                          --no_code_motion --debug --core=plain --dptr=16,1  #
+#                          --data_model=large --code_model=banked             #
+#                          --calling_convention=xdata_reentrant               #
+#                          --place_constants=data_rom --nr_virtual_regs 16    #
+#                          -I D:\AŒﬁœﬂ¥´∏–Õ¯ºº ı\0AøŒ≥Ã…Ëº∆\Ã·Ωª◊ ¡œ\AÕÍ√¿∞Ê÷ #
+#                          «ª€≈©“µºÏ≤‚œµÕ≥\ZStack-2.5.1a\Projects\zstack\Samp #
+#                          les\SampleApp\CC2530DB\ -I                         #
+#                          D:\AŒﬁœﬂ¥´∏–Õ¯ºº ı\0AøŒ≥Ã…Ëº∆\Ã·Ωª◊ ¡œ\AÕÍ√¿∞Ê÷«ª€ #
+#                          ≈©“µºÏ≤‚œµÕ≥\ZStack-2.5.1a\Projects\zstack\Samples #
+#                          \SampleApp\CC2530DB\..\Source\ -I                  #
+#                          D:\AŒﬁœﬂ¥´∏–Õ¯ºº ı\0AøŒ≥Ã…Ëº∆\Ã·Ωª◊ ¡œ\AÕÍ√¿∞Ê÷«ª€ #
+#                          ≈©“µºÏ≤‚œµÕ≥\ZStack-2.5.1a\Projects\zstack\Samples #
+#                          \SampleApp\CC2530DB\..\..\..\ZMain\TI2530DB\ -I    #
+#                          D:\AŒﬁœﬂ¥´∏–Õ¯ºº ı\0AøŒ≥Ã…Ëº∆\Ã·Ωª◊ ¡œ\AÕÍ√¿∞Ê÷«ª€ #
+#                          ≈©“µºÏ≤‚œµÕ≥\ZStack-2.5.1a\Projects\zstack\Samples #
+#                          \SampleApp\CC2530DB\..\..\..\..\..\Components\hal\ #
+#                          include\ -I D:\AŒﬁœﬂ¥´∏–Õ¯ºº ı\0AøŒ≥Ã…Ëº∆\Ã·Ωª◊ ¡œ #
+#                          \AÕÍ√¿∞Ê÷«ª€≈©“µºÏ≤‚œµÕ≥\ZStack-2.5.1a\Projects\zs #
+#                          tack\Samples\SampleApp\CC2530DB\..\..\..\..\..\Com #
+#                          ponents\hal\target\CC2530EB\ -I                    #
+#                          D:\AŒﬁœﬂ¥´∏–Õ¯ºº ı\0AøŒ≥Ã…Ëº∆\Ã·Ωª◊ ¡œ\AÕÍ√¿∞Ê÷«ª€ #
+#                          ≈©“µºÏ≤‚œµÕ≥\ZStack-2.5.1a\Projects\zstack\Samples #
+#                          \SampleApp\CC2530DB\..\..\..\..\..\Components\mac\ #
+#                          include\ -I D:\AŒﬁœﬂ¥´∏–Õ¯ºº ı\0AøŒ≥Ã…Ëº∆\Ã·Ωª◊ ¡œ #
+#                          \AÕÍ√¿∞Ê÷«ª€≈©“µºÏ≤‚œµÕ≥\ZStack-2.5.1a\Projects\zs #
+#                          tack\Samples\SampleApp\CC2530DB\..\..\..\..\..\Com #
+#                          ponents\mac\high_level\ -I                         #
+#                          D:\AŒﬁœﬂ¥´∏–Õ¯ºº ı\0AøŒ≥Ã…Ëº∆\Ã·Ωª◊ ¡œ\AÕÍ√¿∞Ê÷«ª€ #
+#                          ≈©“µºÏ≤‚œµÕ≥\ZStack-2.5.1a\Projects\zstack\Samples #
+#                          \SampleApp\CC2530DB\..\..\..\..\..\Components\mac\ #
+#                          low_level\srf04\ -I D:\AŒﬁœﬂ¥´∏–Õ¯ºº ı\0AøŒ≥Ã…Ëº∆\ #
+#                          Ã·Ωª◊ ¡œ\AÕÍ√¿∞Ê÷«ª€≈©“µºÏ≤‚œµÕ≥\ZStack-2.5.1a\Pro #
+#                          jects\zstack\Samples\SampleApp\CC2530DB\..\..\..\. #
+#                          .\..\Components\mac\low_level\srf04\single_chip\   #
+#                          -I D:\AŒﬁœﬂ¥´∏–Õ¯ºº ı\0AøŒ≥Ã…Ëº∆\Ã·Ωª◊ ¡œ\AÕÍ√¿∞Ê÷ #
+#                          «ª€≈©“µºÏ≤‚œµÕ≥\ZStack-2.5.1a\Projects\zstack\Samp #
+#                          les\SampleApp\CC2530DB\..\..\..\..\..\Components\m #
+#                          t\ -I D:\AŒﬁœﬂ¥´∏–Õ¯ºº ı\0AøŒ≥Ã…Ëº∆\Ã·Ωª◊ ¡œ\AÕÍ√¿ #
+#                          ∞Ê÷«ª€≈©“µºÏ≤‚œµÕ≥\ZStack-2.5.1a\Projects\zstack\S #
+#                          amples\SampleApp\CC2530DB\..\..\..\..\..\Component #
+#                          s\osal\include\ -I D:\AŒﬁœﬂ¥´∏–Õ¯ºº ı\0AøŒ≥Ã…Ëº∆\Ã #
+#                          ·Ωª◊ ¡œ\AÕÍ√¿∞Ê÷«ª€≈©“µºÏ≤‚œµÕ≥\ZStack-2.5.1a\Proj #
+#                          ects\zstack\Samples\SampleApp\CC2530DB\..\..\..\.. #
+#                          \..\Components\services\saddr\ -I                  #
+#                          D:\AŒﬁœﬂ¥´∏–Õ¯ºº ı\0AøŒ≥Ã…Ëº∆\Ã·Ωª◊ ¡œ\AÕÍ√¿∞Ê÷«ª€ #
+#                          ≈©“µºÏ≤‚œµÕ≥\ZStack-2.5.1a\Projects\zstack\Samples #
+#                          \SampleApp\CC2530DB\..\..\..\..\..\Components\serv #
+#                          ices\sdata\ -I D:\AŒﬁœﬂ¥´∏–Õ¯ºº ı\0AøŒ≥Ã…Ëº∆\Ã·Ωª◊ #
+#                           ¡œ\AÕÍ√¿∞Ê÷«ª€≈©“µºÏ≤‚œµÕ≥\ZStack-2.5.1a\Projects #
+#                          \zstack\Samples\SampleApp\CC2530DB\..\..\..\..\..\ #
+#                          Components\stack\af\ -I D:\AŒﬁœﬂ¥´∏–Õ¯ºº ı\0AøŒ≥Ã… #
+#                          Ëº∆\Ã·Ωª◊ ¡œ\AÕÍ√¿∞Ê÷«ª€≈©“µºÏ≤‚œµÕ≥\ZStack-2.5.1a #
+#                          \Projects\zstack\Samples\SampleApp\CC2530DB\..\..\ #
+#                          ..\..\..\Components\stack\nwk\ -I                  #
+#                          D:\AŒﬁœﬂ¥´∏–Õ¯ºº ı\0AøŒ≥Ã…Ëº∆\Ã·Ωª◊ ¡œ\AÕÍ√¿∞Ê÷«ª€ #
+#                          ≈©“µºÏ≤‚œµÕ≥\ZStack-2.5.1a\Projects\zstack\Samples #
+#                          \SampleApp\CC2530DB\..\..\..\..\..\Components\stac #
+#                          k\sapi\ -I D:\AŒﬁœﬂ¥´∏–Õ¯ºº ı\0AøŒ≥Ã…Ëº∆\Ã·Ωª◊ ¡œ\ #
+#                          AÕÍ√¿∞Ê÷«ª€≈©“µºÏ≤‚œµÕ≥\ZStack-2.5.1a\Projects\zst #
+#                          ack\Samples\SampleApp\CC2530DB\..\..\..\..\..\Comp #
+#                          onents\stack\sec\ -I D:\AŒﬁœﬂ¥´∏–Õ¯ºº ı\0AøŒ≥Ã…Ëº∆ #
+#                          \Ã·Ωª◊ ¡œ\AÕÍ√¿∞Ê÷«ª€≈©“µºÏ≤‚œµÕ≥\ZStack-2.5.1a\Pr #
+#                          ojects\zstack\Samples\SampleApp\CC2530DB\..\..\..\ #
+#                          ..\..\Components\stack\sys\ -I                     #
+#                          D:\AŒﬁœﬂ¥´∏–Õ¯ºº ı\0AøŒ≥Ã…Ëº∆\Ã·Ωª◊ ¡œ\AÕÍ√¿∞Ê÷«ª€ #
+#                          ≈©“µºÏ≤‚œµÕ≥\ZStack-2.5.1a\Projects\zstack\Samples #
+#                          \SampleApp\CC2530DB\..\..\..\..\..\Components\stac #
+#                          k\zdo\ -I D:\AŒﬁœﬂ¥´∏–Õ¯ºº ı\0AøŒ≥Ã…Ëº∆\Ã·Ωª◊ ¡œ\A #
+#                          ÕÍ√¿∞Ê÷«ª€≈©“µºÏ≤‚œµÕ≥\ZStack-2.5.1a\Projects\zsta #
+#                          ck\Samples\SampleApp\CC2530DB\..\..\..\..\..\Compo #
+#                          nents\zmac\ -I D:\AŒﬁœﬂ¥´∏–Õ¯ºº ı\0AøŒ≥Ã…Ëº∆\Ã·Ωª◊ #
+#                           ¡œ\AÕÍ√¿∞Ê÷«ª€≈©“µºÏ≤‚œµÕ≥\ZStack-2.5.1a\Projects #
+#                          \zstack\Samples\SampleApp\CC2530DB\..\..\..\..\..\ #
+#                          Components\zmac\f8w\ -Ohz --require_prototypes     #
+#    List file          =  D:\AŒﬁœﬂ¥´∏–Õ¯ºº ı\0AøŒ≥Ã…Ëº∆\Ã·Ωª◊ ¡œ\AÕÍ√¿∞Ê÷«ª€ #
+#                          ≈©“µºÏ≤‚œµÕ≥\ZStack-2.5.1a\Projects\zstack\Samples #
+#                          \SampleApp\CC2530DB\CoordinatorEB\List\ESP8266.lst #
+#    Object file        =  D:\AŒﬁœﬂ¥´∏–Õ¯ºº ı\0AøŒ≥Ã…Ëº∆\Ã·Ωª◊ ¡œ\AÕÍ√¿∞Ê÷«ª€ #
+#                          ≈©“µºÏ≤‚œµÕ≥\ZStack-2.5.1a\Projects\zstack\Samples #
+#                          \SampleApp\CC2530DB\CoordinatorEB\Obj\ESP8266.r51  #
+#                                                                             #
+#                                                                             #
+###############################################################################
+
+D:\AŒﬁœﬂ¥´∏–Õ¯ºº ı\0AøŒ≥Ã…Ëº∆\Ã·Ωª◊ ¡œ\AÕÍ√¿∞Ê÷«ª€≈©“µºÏ≤‚œµÕ≥\ZStack-2.5.1a\Projects\zstack\Samples\SampleApp\Source\ESP8266.c
+      1          #include <ioCC2530.h>
+
+   \                                 In  segment SFR_AN, at 0x8f
+   \   unsigned char volatile __sfr P0INP
+   \                     P0INP:
+   \   000000                DS 1
+
+   \                                 In  segment SFR_AN, at 0xe8
+   \   union <unnamed> volatile __sfr _A_IRCON2
+   \                     _A_IRCON2:
+   \   000000                DS 1
+
+   \                                 In  segment SFR_AN, at 0xf1
+   \   unsigned char volatile __sfr PERCFG
+   \                     PERCFG:
+   \   000000                DS 1
+
+   \                                 In  segment SFR_AN, at 0xf3
+   \   unsigned char volatile __sfr P0SEL
+   \                     P0SEL:
+   \   000000                DS 1
+
+   \                                 In  segment SFR_AN, at 0xf8
+   \   union <unnamed> volatile __sfr _A_U1CSR
+   \                     _A_U1CSR:
+   \   000000                DS 1
+
+   \                                 In  segment SFR_AN, at 0xf9
+   \   unsigned char volatile __sfr U1DBUF
+   \                     U1DBUF:
+   \   000000                DS 1
+
+   \                                 In  segment SFR_AN, at 0xfa
+   \   unsigned char volatile __sfr U1BAUD
+   \                     U1BAUD:
+   \   000000                DS 1
+
+   \                                 In  segment SFR_AN, at 0xfc
+   \   unsigned char volatile __sfr U1GCR
+   \                     U1GCR:
+   \   000000                DS 1
+
+   \                                 In  segment SFR_AN, at 0xfd
+   \   unsigned char volatile __sfr P0DIR
+   \                     P0DIR:
+   \   000000                DS 1
+      2          #include "OnBoard.h"
+      3          #include "OSAL.h"
+      4          #include "hal_uart.h"
+      5          #include "hal_mcu.h"
+      6          #include "ESP8266.h"
+      7          #include "MT_UART.h"
+      8          #include "hal_defs.h"
+      9          
+     10          // ÃÌº”sprintfµƒ…˘√˜
+     11          extern int sprintf(char *, const char *, ...);
+     12          
+     13          //  π”√Z-StackÃ·π©µƒ◊÷∑˚¥Æ∫Ø ˝
+     14          #define osal_strlen strlen
+     15          #define osal_memset memset
+     16          
+     17          void osal_delay(unsigned int n);
+     18          void WiFi_InitUART1(void);
+     19          void WiFi_ConnectToAP(void);
+     20          void zclSampleSw_InitUart(void);
+     21          static void zclSampleSw_UartCB0(unsigned char port, unsigned char event);
+     22          static void zclSampleSw_UartCB1(unsigned char port, unsigned char event);
+     23          void Connect(void);
+     24          void Uart1TX_Send_String(unsigned char *Data,int len);
+     25          void esp8266_send_temp(void);
+     26          void esp8266_send_humi(void);
+     27          void esp8266_send_soil(void);
+     28          void esp8266_send_th_online(bool online);
+     29          void esp8266_send_s_online(bool online);
+     30          
+     31          #define RX_MAX_LENGTH       20
+
+   \                                 In  segment XDATA_Z, align 1, keep-with-next
+     32          uint8   RX_BUFFER[RX_MAX_LENGTH];
+   \                     RX_BUFFER:
+   \   000000                DS 20
+   \   000014                REQUIRE __INIT_XDATA_Z
+     33          #define ZCLSAMPLESW_UART_BUF_LEN 256
+     34          
+
+   \                                 In  segment BANKED_CODE, align 1, keep-with-next
+     35          void osal_delay(unsigned int ms) {
+   \                     osal_delay:
+   \   000000   74F7         MOV     A,#-0x9
+   \   000002   12....       LCALL   ?BANKED_ENTER_XDATA
+   \   000005                ; Saved register size: 9
+   \   000005                ; Auto size: 0
+   \   000005   EA           MOV     A,R2
+   \   000006   FE           MOV     R6,A
+   \   000007   EB           MOV     A,R3
+   \   000008   FF           MOV     R7,A
+   \   000009   8007         SJMP    ??osal_delay_0
+     36              while(ms--) {
+     37                  Onboard_wait(1000);
+   \                     ??osal_delay_1:
+   \   00000B                ; Setup parameters for call to function Onboard_wait
+   \   00000B   7AE8         MOV     R2,#-0x18
+   \   00000D   7B03         MOV     R3,#0x3
+   \   00000F   12....       LCALL   ??Onboard_wait?relay
+     38              }
+   \                     ??osal_delay_0:
+   \   000012   EE           MOV     A,R6
+   \   000013   F8           MOV     R0,A
+   \   000014   EF           MOV     A,R7
+   \   000015   F9           MOV     R1,A
+   \   000016   E8           MOV     A,R0
+   \   000017   24FF         ADD     A,#-0x1
+   \   000019   1E           DEC     R6
+   \   00001A   E9           MOV     A,R1
+   \   00001B   34FF         ADDC    A,#-0x1
+   \   00001D   FF           MOV     R7,A
+   \   00001E   E8           MOV     A,R0
+   \   00001F   49           ORL     A,R1
+   \   000020   70E9         JNZ     ??osal_delay_1
+     39          }
+   \   000022   02....       LJMP    ?Subroutine0 & 0xFFFF
+
+   \                                 In  segment BANKED_CODE, align 1, keep-with-next
+   \                     ?Subroutine0:
+   \   000000   7F01         MOV     R7,#0x1
+   \   000002   02....       LJMP    ?BANKED_LEAVE_XDATA
+     40          
+
+   \                                 In  segment XDATA_Z, align 1, keep-with-next
+     41          char rx_buf[200];
+   \                     rx_buf:
+   \   000000                DS 200
+   \   0000C8                REQUIRE __INIT_XDATA_Z
+     42          
+
+   \                                 In  segment BANKED_CODE, align 1, keep-with-next
+     43          void zclSampleSw_InitUart(void) {    
+   \                     zclSampleSw_InitUart:
+   \   000000   C082         PUSH    DPL
+   \   000002   C083         PUSH    DPH
+   \   000004                ; Saved register size: 2
+   \   000004                ; Auto size: 29
+   \   000004   74E3         MOV     A,#-0x1d
+   \   000006   12....       LCALL   ?ALLOC_XSTACK8
+     44              halUARTCfg_t uartConfig;    
+     45              uartConfig.configured          = TRUE;
+   \   000009   85..82       MOV     DPL,?XSP + 0
+   \   00000C   85..83       MOV     DPH,?XSP + 1
+   \   00000F   7401         MOV     A,#0x1
+   \   000011   F0           MOVX    @DPTR,A
+     46              uartConfig.baudRate            = HAL_UART_BR_115200;
+   \   000012   12....       LCALL   ?XSTACK_DISP0_8
+   \   000015   7404         MOV     A,#0x4
+   \   000017   F0           MOVX    @DPTR,A
+     47              uartConfig.flowControl         = FALSE;
+   \   000018   7402         MOV     A,#0x2
+   \   00001A   12....       LCALL   ?XSTACK_DISP0_8
+   \   00001D   E4           CLR     A
+   \   00001E   F0           MOVX    @DPTR,A
+     48              uartConfig.flowControlThreshold= 0;
+   \   00001F   7403         MOV     A,#0x3
+   \   000021   12....       LCALL   ?XSTACK_DISP0_8
+   \   000024   E4           CLR     A
+   \   000025   F0           MOVX    @DPTR,A
+   \   000026   A3           INC     DPTR
+   \   000027   F0           MOVX    @DPTR,A
+     49              uartConfig.rx.maxBufSize       = ZCLSAMPLESW_UART_BUF_LEN;
+   \   000028   740A         MOV     A,#0xa
+   \   00002A   12....       LCALL   ?XSTACK_DISP0_8
+   \   00002D   E4           CLR     A
+   \   00002E   F0           MOVX    @DPTR,A
+   \   00002F   A3           INC     DPTR
+   \   000030   04           INC     A
+   \   000031   F0           MOVX    @DPTR,A
+     50              uartConfig.tx.maxBufSize       = 0;
+   \   000032   7412         MOV     A,#0x12
+   \   000034   12....       LCALL   ?XSTACK_DISP0_8
+   \   000037   E4           CLR     A
+   \   000038   F0           MOVX    @DPTR,A
+   \   000039   A3           INC     DPTR
+   \   00003A   F0           MOVX    @DPTR,A
+     51              uartConfig.idleTimeout         = 6;
+   \   00003B   7405         MOV     A,#0x5
+   \   00003D   12....       LCALL   ?XSTACK_DISP0_8
+   \   000040   7406         MOV     A,#0x6
+   \   000042   F0           MOVX    @DPTR,A
+     52              uartConfig.intEnable           = TRUE;
+   \   000043   7416         MOV     A,#0x16
+   \   000045   12....       LCALL   ?XSTACK_DISP0_8
+   \   000048   7401         MOV     A,#0x1
+   \   00004A   F0           MOVX    @DPTR,A
+     53              uartConfig.callBackFunc        = zclSampleSw_UartCB0;
+   \   00004B   741B         MOV     A,#0x1b
+   \   00004D   12....       LCALL   ?XSTACK_DISP0_8
+   \   000050   74..         MOV     A,#??zclSampleSw_UartCB0?relay & 0xff
+   \   000052   F0           MOVX    @DPTR,A
+   \   000053   A3           INC     DPTR
+   \   000054   74..         MOV     A,#(??zclSampleSw_UartCB0?relay >> 8) & 0xff
+   \   000056   12....       LCALL   ?Subroutine6 & 0xFFFF
+     54              HalUARTOpen(HAL_UART_PORT_0, &uartConfig);
+   \                     ??CrossCallReturnLabel_2:
+   \   000059   7900         MOV     R1,#0x0
+   \   00005B   02....       LJMP    ?Subroutine1 & 0xFFFF
+     55          }
+
+   \                                 In  segment BANKED_CODE, align 1, keep-with-next
+   \                     ?Subroutine6:
+   \   000000   F0           MOVX    @DPTR,A
+   \   000001                ; Setup parameters for call to function HalUARTOpen
+   \   000001                ; Setup parameters for call to function HalUARTOpen
+   \   000001   85..82       MOV     DPL,?XSP + 0
+   \   000004   85..83       MOV     DPH,?XSP + 1
+   \   000007   AA82         MOV     R2,DPL
+   \   000009   AB83         MOV     R3,DPH
+   \   00000B   22           RET
+
+   \                                 In  segment BANKED_CODE, align 1, keep-with-next
+   \                     ?Subroutine1:
+   \   000000   12....       LCALL   ??HalUARTOpen?relay
+   \   000003   741D         MOV     A,#0x1d
+   \   000005   12....       LCALL   ?DEALLOC_XSTACK8
+   \   000008                REQUIRE ??Subroutine9_0
+   \   000008                ; // Fall through to label ??Subroutine9_0
+
+   \                                 In  segment BANKED_CODE, align 1, keep-with-next
+   \                     ??Subroutine9_0:
+   \   000000   D083         POP     DPH
+   \   000002   D082         POP     DPL
+   \   000004   02....       LJMP    ?BRET
+     56          
+
+   \                                 In  segment BANKED_CODE, align 1, keep-with-next
+     57          static void zclSampleSw_UartCB0(unsigned char port, unsigned char event) {    
+   \                     zclSampleSw_UartCB0:
+   \   000000   74F7         MOV     A,#-0x9
+   \   000002   12....       LCALL   ?BANKED_ENTER_XDATA
+   \   000005                ; Saved register size: 9
+   \   000005                ; Auto size: 0
+     58              uint8 RX_Length = 0;
+     59              RX_Length = Hal_UART_RxBufLen(0);
+   \   000005                ; Setup parameters for call to function Hal_UART_RxBufLen
+   \   000005   7900         MOV     R1,#0x0
+   \   000007   12....       LCALL   ??Hal_UART_RxBufLen?relay
+   \   00000A   EA           MOV     A,R2
+   \   00000B   F8           MOV     R0,A
+     60              if(RX_Length != 0) {
+   \   00000C   6010         JZ      ??CrossCallReturnLabel_0
+     61                  HalUARTRead(0 , RX_BUFFER , RX_Length);
+   \   00000E   8882         MOV     DPL,R0
+   \   000010   AE82         MOV     R6,DPL
+   \   000012                ; Setup parameters for call to function HalUARTRead
+   \   000012   FC           MOV     R4,A
+   \   000013   7D00         MOV     R5,#0x0
+   \   000015   7A..         MOV     R2,#RX_BUFFER & 0xff
+   \   000017   7B..         MOV     R3,#(RX_BUFFER >> 8) & 0xff
+   \   000019   7900         MOV     R1,#0x0
+   \   00001B   12....       LCALL   ?Subroutine5 & 0xFFFF
+     62                  HalUARTWrite(0 ,  RX_BUFFER , RX_Length);
+     63              }  
+     64          }
+   \                     ??CrossCallReturnLabel_0:
+   \   00001E   02....       LJMP    ?Subroutine0 & 0xFFFF
+
+   \                                 In  segment BANKED_CODE, align 1, keep-with-next
+   \                     ?Subroutine5:
+   \   000000   12....       LCALL   ??HalUARTRead?relay
+   \   000003                ; Setup parameters for call to function HalUARTWrite
+   \   000003                ; Setup parameters for call to function HalUARTWrite
+   \   000003   EE           MOV     A,R6
+   \   000004   FC           MOV     R4,A
+   \   000005   7D00         MOV     R5,#0x0
+   \   000007   7A..         MOV     R2,#RX_BUFFER & 0xff
+   \   000009   7B..         MOV     R3,#(RX_BUFFER >> 8) & 0xff
+   \   00000B   7900         MOV     R1,#0x0
+   \   00000D   12....       LCALL   ??HalUARTWrite?relay
+   \   000010   22           RET
+     65          
+
+   \                                 In  segment BANKED_CODE, align 1, keep-with-next
+     66          void WiFi_InitUART1(void) { 
+   \                     WiFi_InitUART1:
+   \   000000   C082         PUSH    DPL
+   \   000002   C083         PUSH    DPH
+   \   000004                ; Saved register size: 2
+   \   000004                ; Auto size: 29
+   \   000004   74E3         MOV     A,#-0x1d
+   \   000006   12....       LCALL   ?ALLOC_XSTACK8
+     67              halUARTCfg_t uartConfig;    
+     68              P0SEL &= ~0x30;
+   \   000009   53F3CF       ANL     0xf3,#0xcf
+     69              P0SEL |= 0x30;
+   \   00000C   43F330       ORL     0xf3,#0x30
+     70              P0DIR |= 0x10;
+   \   00000F   43FD10       ORL     0xfd,#0x10
+     71              P0DIR &= ~0x20;
+   \   000012   53FDDF       ANL     0xfd,#0xdf
+     72              P0INP &= ~0x20;
+   \   000015   538FDF       ANL     0x8f,#0xdf
+     73              
+     74              PERCFG &= ~0x02;
+   \   000018   53F1FD       ANL     0xf1,#0xfd
+     75              U1CSR |= 0x80;
+   \   00001B   D2FF         SETB    0xf8.7
+     76              U1GCR = 11;
+   \   00001D   75FC0B       MOV     0xfc,#0xb
+     77              U1BAUD = 216;
+   \   000020   75FAD8       MOV     0xfa,#-0x28
+     78              
+     79              uartConfig.configured           = TRUE;
+   \   000023   85..82       MOV     DPL,?XSP + 0
+   \   000026   85..83       MOV     DPH,?XSP + 1
+   \   000029   7401         MOV     A,#0x1
+   \   00002B   F0           MOVX    @DPTR,A
+     80              uartConfig.baudRate             = HAL_UART_BR_115200;
+   \   00002C   12....       LCALL   ?XSTACK_DISP0_8
+   \   00002F   7404         MOV     A,#0x4
+   \   000031   F0           MOVX    @DPTR,A
+     81              uartConfig.flowControl          = HAL_UART_FLOW_OFF;
+   \   000032   7402         MOV     A,#0x2
+   \   000034   12....       LCALL   ?XSTACK_DISP0_8
+   \   000037   E4           CLR     A
+   \   000038   F0           MOVX    @DPTR,A
+     82              uartConfig.flowControlThreshold = 0;
+   \   000039   7403         MOV     A,#0x3
+   \   00003B   12....       LCALL   ?XSTACK_DISP0_8
+   \   00003E   E4           CLR     A
+   \   00003F   F0           MOVX    @DPTR,A
+   \   000040   A3           INC     DPTR
+   \   000041   F0           MOVX    @DPTR,A
+     83              uartConfig.rx.maxBufSize        = ZCLSAMPLESW_UART_BUF_LEN;
+   \   000042   740A         MOV     A,#0xa
+   \   000044   12....       LCALL   ?XSTACK_DISP0_8
+   \   000047   E4           CLR     A
+   \   000048   F0           MOVX    @DPTR,A
+   \   000049   A3           INC     DPTR
+   \   00004A   04           INC     A
+   \   00004B   F0           MOVX    @DPTR,A
+     84              uartConfig.tx.maxBufSize        = ZCLSAMPLESW_UART_BUF_LEN;
+   \   00004C   7412         MOV     A,#0x12
+   \   00004E   12....       LCALL   ?XSTACK_DISP0_8
+   \   000051   E4           CLR     A
+   \   000052   F0           MOVX    @DPTR,A
+   \   000053   A3           INC     DPTR
+   \   000054   04           INC     A
+   \   000055   F0           MOVX    @DPTR,A
+     85              uartConfig.idleTimeout          = 6;
+   \   000056   7405         MOV     A,#0x5
+   \   000058   12....       LCALL   ?XSTACK_DISP0_8
+   \   00005B   7406         MOV     A,#0x6
+   \   00005D   F0           MOVX    @DPTR,A
+     86              uartConfig.intEnable            = TRUE;
+   \   00005E   7416         MOV     A,#0x16
+   \   000060   12....       LCALL   ?XSTACK_DISP0_8
+   \   000063   7401         MOV     A,#0x1
+   \   000065   F0           MOVX    @DPTR,A
+     87              uartConfig.callBackFunc         = zclSampleSw_UartCB1;
+   \   000066   741B         MOV     A,#0x1b
+   \   000068   12....       LCALL   ?XSTACK_DISP0_8
+   \   00006B   74..         MOV     A,#??zclSampleSw_UartCB1?relay & 0xff
+   \   00006D   F0           MOVX    @DPTR,A
+   \   00006E   A3           INC     DPTR
+   \   00006F   74..         MOV     A,#(??zclSampleSw_UartCB1?relay >> 8) & 0xff
+   \   000071   12....       LCALL   ?Subroutine6 & 0xFFFF
+     88              
+     89              HalUARTOpen(HAL_UART_PORT_1, &uartConfig);
+   \                     ??CrossCallReturnLabel_3:
+   \   000074   7901         MOV     R1,#0x1
+   \   000076   02....       LJMP    ?Subroutine1 & 0xFFFF
+   \   000079                REQUIRE P0SEL
+   \   000079                REQUIRE P0DIR
+   \   000079                REQUIRE P0INP
+   \   000079                REQUIRE PERCFG
+   \   000079                REQUIRE _A_U1CSR
+   \   000079                REQUIRE U1GCR
+   \   000079                REQUIRE U1BAUD
+     90          }
+     91          
+
+   \                                 In  segment BANKED_CODE, align 1, keep-with-next
+     92          static void zclSampleSw_UartCB1(unsigned char port, unsigned char event) {    
+   \                     zclSampleSw_UartCB1:
+   \   000000   74F7         MOV     A,#-0x9
+   \   000002   12....       LCALL   ?BANKED_ENTER_XDATA
+   \   000005                ; Saved register size: 9
+   \   000005                ; Auto size: 0
+     93              uint8 RX_Length = 0;
+     94              static int s_count = 99;
+     95              s_count++; 
+   \   000005   90....       MOV     DPTR,#??s_count
+   \   000008   E0           MOVX    A,@DPTR
+   \   000009   2401         ADD     A,#0x1
+   \   00000B   F0           MOVX    @DPTR,A
+   \   00000C   A3           INC     DPTR
+   \   00000D   E0           MOVX    A,@DPTR
+   \   00000E   3400         ADDC    A,#0x0
+   \   000010   F0           MOVX    @DPTR,A
+     96              RX_Length = Hal_UART_RxBufLen(HAL_UART_PORT_1);
+   \   000011                ; Setup parameters for call to function Hal_UART_RxBufLen
+   \   000011   7901         MOV     R1,#0x1
+   \   000013   12....       LCALL   ??Hal_UART_RxBufLen?relay
+   \   000016   EA           MOV     A,R2
+   \   000017   F8           MOV     R0,A
+     97              if(RX_Length==0) return;
+   \   000018   6010         JZ      ??CrossCallReturnLabel_1
+     98              HalUARTRead(1 , RX_BUFFER , RX_Length);
+   \   00001A   8882         MOV     DPL,R0
+   \   00001C   AE82         MOV     R6,DPL
+   \   00001E                ; Setup parameters for call to function HalUARTRead
+   \   00001E   FC           MOV     R4,A
+   \   00001F   7D00         MOV     R5,#0x0
+   \   000021   7A..         MOV     R2,#RX_BUFFER & 0xff
+   \   000023   7B..         MOV     R3,#(RX_BUFFER >> 8) & 0xff
+   \   000025   7901         MOV     R1,#0x1
+   \   000027   12....       LCALL   ?Subroutine5 & 0xFFFF
+     99              HalUARTWrite(0 ,  RX_BUFFER , RX_Length);
+    100          }
+   \                     ??CrossCallReturnLabel_1:
+   \   00002A                REQUIRE ?Subroutine0
+   \   00002A                ; // Fall through to label ?Subroutine0
+
+   \                                 In  segment XDATA_I, align 1, keep-with-next
+   \                     ??s_count:
+   \   000000                DS 2
+   \   000002                REQUIRE `?<Initializer for s_count>`
+   \   000002                REQUIRE __INIT_XDATA_I
+    101          
+
+   \                                 In  segment BANKED_CODE, align 1, keep-with-next
+    102          void Uart1TX_Send_String(unsigned char *Data,int len) {
+   \                     Uart1TX_Send_String:
+   \   000000   74F7         MOV     A,#-0x9
+   \   000002   12....       LCALL   ?BANKED_ENTER_XDATA
+   \   000005                ; Saved register size: 9
+   \   000005                ; Auto size: 0
+    103              int j;
+    104              for(j=0;j<len;j++) {
+   \   000005   7800         MOV     R0,#0x0
+   \   000007   7900         MOV     R1,#0x0
+   \   000009   801A         SJMP    ??Uart1TX_Send_String_0
+    105                  U1DBUF = *Data++;   
+   \                     ??Uart1TX_Send_String_1:
+   \   00000B   8A82         MOV     DPL,R2
+   \   00000D   8B83         MOV     DPH,R3
+   \   00000F   E0           MOVX    A,@DPTR
+   \   000010   F5F9         MOV     0xf9,A
+   \   000012   A3           INC     DPTR
+   \   000013   AA82         MOV     R2,DPL
+   \   000015   AB83         MOV     R3,DPH
+    106                  while(UTX1IF == 0);
+   \                     ??Uart1TX_Send_String_2:
+   \   000017   A2EA         MOV     C,0xe8.2
+   \   000019   50FC         JNC     ??Uart1TX_Send_String_2
+    107                  UTX1IF = 0;
+   \   00001B   C2EA         CLR     0xe8.2
+    108              }
+   \   00001D   E8           MOV     A,R0
+   \   00001E   2401         ADD     A,#0x1
+   \   000020   08           INC     R0
+   \   000021   E9           MOV     A,R1
+   \   000022   3400         ADDC    A,#0x0
+   \   000024   F9           MOV     R1,A
+   \                     ??Uart1TX_Send_String_0:
+   \   000025   C3           CLR     C
+   \   000026   E8           MOV     A,R0
+   \   000027   9C           SUBB    A,R4
+   \   000028   E9           MOV     A,R1
+   \   000029   9D           SUBB    A,R5
+   \   00002A   A2D2         MOV     C,0xD0 /* PSW */.2
+   \   00002C   65D0         XRL     A,PSW
+   \   00002E   33           RLC     A
+   \   00002F   40DA         JC      ??Uart1TX_Send_String_1
+    109          }
+   \   000031   80..         SJMP    ?Subroutine0
+   \   000033                REQUIRE U1DBUF
+   \   000033                REQUIRE _A_IRCON2
+    110          
+    111          #define AT_CWMODE_CMD         "AT+CWMODE=1\r\n"
+    112          #define AT_CIPMUX_CMD         "AT+CIPMUX=0\r\n"
+    113          #define AT_CWJAP_CMD          "AT+CWJAP=\"chx\",\"12345678\"\r\n"
+    114          #define AT_CIPSTART_CMD       "AT+CIPSTART=\"TCP\",\"183.230.40.96\",1883\r\n"
+    115          #define AT_MQTTUSERCFG_CMD       "AT+MQTTUSERCFG=0,1,\"ESP8266\",\"eCBf6866Ij\",\"version=2018-10-31&res=products%2FeCBf6866Ij%2Fdevices%2FESP8266&et=1919690639&method=sha1&sign=Qfo%2B2p%2F6Z97YP05Rd0DgDzn0ljk%3D\",0,0,\"\"\r\n"
+    116          #define AT_MQTTCONN_CMD      "AT+MQTTCONN=0,\"183.230.40.96\",1883,1\r\n"
+    117          #define AT_MQTTSUB_CMD     "AT+MQTTSUB=0,\"$sys/eCBf6866Ij/ESP8266/thing/property/post/reply\",1\r\n"
+    118          
+
+   \                                 In  segment BANKED_CODE, align 1, keep-with-next
+    119          void Connect(void) {
+   \                     Connect:
+   \   000000   C082         PUSH    DPL
+   \   000002   C083         PUSH    DPH
+   \   000004                ; Saved register size: 2
+   \   000004                ; Auto size: 0
+    120              Uart1TX_Send_String((unsigned char *)AT_CWMODE_CMD, strlen(AT_CWMODE_CMD));
+   \   000004                ; Setup parameters for call to function Uart1TX_Send_String
+   \   000004   7C0D         MOV     R4,#0xd
+   \   000006   7D00         MOV     R5,#0x0
+   \   000008   7A..         MOV     R2,#`?<Constant "AT+CWMODE=1\\r\\n">` & 0xff
+   \   00000A   7B..         MOV     R3,#(`?<Constant "AT+CWMODE=1\\r\\n">` >> 8) & 0xff
+   \   00000C   12....       LCALL   ?Subroutine7 & 0xFFFF
+    121              osal_delay(1000);  
+    122              
+    123              Uart1TX_Send_String((unsigned char *)AT_CIPMUX_CMD, strlen(AT_CIPMUX_CMD));
+   \                     ??CrossCallReturnLabel_4:
+   \   00000F                ; Setup parameters for call to function Uart1TX_Send_String
+   \   00000F   7C0D         MOV     R4,#0xd
+   \   000011   7D00         MOV     R5,#0x0
+   \   000013   7A..         MOV     R2,#`?<Constant "AT+CIPMUX=0\\r\\n">` & 0xff
+   \   000015   7B..         MOV     R3,#(`?<Constant "AT+CIPMUX=0\\r\\n">` >> 8) & 0xff
+   \   000017   12....       LCALL   ?Subroutine7 & 0xFFFF
+    124              osal_delay(1000); 
+    125            
+    126             Uart1TX_Send_String((unsigned char *)AT_CWJAP_CMD, strlen(AT_CWJAP_CMD));
+   \                     ??CrossCallReturnLabel_5:
+   \   00001A                ; Setup parameters for call to function Uart1TX_Send_String
+   \   00001A   7C1B         MOV     R4,#0x1b
+   \   00001C   7D00         MOV     R5,#0x0
+   \   00001E   7A..         MOV     R2,#`?<Constant "AT+CWJAP=\\"chx\\",\\"12345...">` & 0xff
+   \   000020   7B..         MOV     R3,#(`?<Constant "AT+CWJAP=\\"chx\\",\\"12345...">` >> 8) & 0xff
+   \   000022   12....       LCALL   ?Subroutine4 & 0xFFFF
+    127             osal_delay(1500);  
+    128            
+    129             Uart1TX_Send_String((unsigned char *)AT_CIPSTART_CMD, strlen(AT_CIPSTART_CMD));
+   \                     ??CrossCallReturnLabel_11:
+   \   000025                ; Setup parameters for call to function Uart1TX_Send_String
+   \   000025   7C28         MOV     R4,#0x28
+   \   000027   7D00         MOV     R5,#0x0
+   \   000029   7A..         MOV     R2,#`?<Constant "AT+CIPSTART=\\"TCP\\",\\"18...">` & 0xff
+   \   00002B   7B..         MOV     R3,#(`?<Constant "AT+CIPSTART=\\"TCP\\",\\"18...">` >> 8) & 0xff
+   \   00002D   12....       LCALL   ?Subroutine4 & 0xFFFF
+    130             osal_delay(1500);  
+    131             
+    132             Uart1TX_Send_String((unsigned char *)AT_MQTTUSERCFG_CMD, strlen(AT_MQTTUSERCFG_CMD));
+   \                     ??CrossCallReturnLabel_12:
+   \   000030                ; Setup parameters for call to function Uart1TX_Send_String
+   \   000030   7CB7         MOV     R4,#-0x49
+   \   000032   7D00         MOV     R5,#0x0
+   \   000034   7A..         MOV     R2,#`?<Constant "AT+MQTTUSERCFG=0,1,\\"E...">` & 0xff
+   \   000036   7B..         MOV     R3,#(`?<Constant "AT+MQTTUSERCFG=0,1,\\"E...">` >> 8) & 0xff
+   \   000038   12....       LCALL   ??Uart1TX_Send_String?relay
+    133             osal_delay(15000);
+   \   00003B                ; Setup parameters for call to function osal_delay
+   \   00003B   7A98         MOV     R2,#-0x68
+   \   00003D   7B3A         MOV     R3,#0x3a
+   \   00003F   12....       LCALL   ??osal_delay?relay
+    134             
+    135             Uart1TX_Send_String((unsigned char *)AT_MQTTCONN_CMD, strlen(AT_MQTTCONN_CMD));
+   \   000042                ; Setup parameters for call to function Uart1TX_Send_String
+   \   000042   7C26         MOV     R4,#0x26
+   \   000044   7D00         MOV     R5,#0x0
+   \   000046   7A..         MOV     R2,#`?<Constant "AT+MQTTCONN=0,\\"183.23...">` & 0xff
+   \   000048   7B..         MOV     R3,#(`?<Constant "AT+MQTTCONN=0,\\"183.23...">` >> 8) & 0xff
+   \   00004A   12....       LCALL   ?Subroutine4 & 0xFFFF
+    136             osal_delay(1500);
+    137          
+    138             Uart1TX_Send_String((unsigned char *)AT_MQTTSUB_CMD, strlen(AT_MQTTSUB_CMD));
+   \                     ??CrossCallReturnLabel_13:
+   \   00004D                ; Setup parameters for call to function Uart1TX_Send_String
+   \   00004D   7C44         MOV     R4,#0x44
+   \   00004F   7D00         MOV     R5,#0x0
+   \   000051   7A..         MOV     R2,#`?<Constant "AT+MQTTSUB=0,\\"$sys/eC...">` & 0xff
+   \   000053   7B..         MOV     R3,#(`?<Constant "AT+MQTTSUB=0,\\"$sys/eC...">` >> 8) & 0xff
+   \   000055   12....       LCALL   ?Subroutine4 & 0xFFFF
+    139             osal_delay(1500);  
+    140          }
+   \                     ??CrossCallReturnLabel_14:
+   \   000058   80..         SJMP    ??Subroutine9_0
+
+   \                                 In  segment BANKED_CODE, align 1, keep-with-next
+   \                     ?Subroutine7:
+   \   000000   12....       LCALL   ??Uart1TX_Send_String?relay
+   \   000003                ; Setup parameters for call to function osal_delay
+   \   000003                ; Setup parameters for call to function osal_delay
+   \   000003   7AE8         MOV     R2,#-0x18
+   \   000005   7B03         MOV     R3,#0x3
+   \   000007   12....       LCALL   ??osal_delay?relay
+   \   00000A   22           RET
+
+   \                                 In  segment BANKED_CODE, align 1, keep-with-next
+   \                     ?Subroutine4:
+   \   000000   12....       LCALL   ??Uart1TX_Send_String?relay
+   \   000003                ; Setup parameters for call to function osal_delay
+   \   000003                ; Setup parameters for call to function osal_delay
+   \   000003                ; Setup parameters for call to function osal_delay
+   \   000003                ; Setup parameters for call to function osal_delay
+   \   000003                ; Setup parameters for call to function osal_delay
+   \   000003                ; Setup parameters for call to function osal_delay
+   \   000003                ; Setup parameters for call to function osal_delay
+   \   000003                ; Setup parameters for call to function osal_delay
+   \   000003                ; Setup parameters for call to function osal_delay
+   \   000003   7ADC         MOV     R2,#-0x24
+   \   000005   7B05         MOV     R3,#0x5
+   \   000007   12....       LCALL   ??osal_delay?relay
+   \   00000A   22           RET
+    141          
+
+   \                                 In  segment BANKED_CODE, align 1, keep-with-next
+    142          void WiFi_ConnectToAP(void) {
+   \                     WiFi_ConnectToAP:
+   \   000000   C082         PUSH    DPL
+   \   000002   C083         PUSH    DPH
+   \   000004                ; Saved register size: 2
+   \   000004                ; Auto size: 0
+    143             zclSampleSw_InitUart();
+   \   000004                ; Setup parameters for call to function zclSampleSw_InitUart
+   \   000004   12....       LCALL   ??zclSampleSw_InitUart?relay
+    144             WiFi_InitUART1();
+   \   000007                ; Setup parameters for call to function WiFi_InitUART1
+   \   000007   12....       LCALL   ??WiFi_InitUART1?relay
+    145             Connect();
+   \   00000A                ; Setup parameters for call to function Connect
+   \   00000A   12....       LCALL   ??Connect?relay
+    146          }
+   \   00000D   80..         SJMP    ??Subroutine9_0
+    147          
+    148          // …˘√˜Õ‚≤ø±‰¡ø£®‘⁄SampleApp.c÷–∂®“Â£©
+    149          extern bool tempHumiNodeOnline;
+    150          extern bool soilNodeOnline;
+    151          extern int tempwendu, humishidu, soilshidu;
+    152          
+
+   \                                 In  segment BANKED_CODE, align 1, keep-with-next
+    153          void esp8266_send_humi(void) {
+   \                     esp8266_send_humi:
+   \   000000   74F6         MOV     A,#-0xa
+   \   000002   12....       LCALL   ?BANKED_ENTER_XDATA
+   \   000005                ; Saved register size: 10
+   \   000005                ; Auto size: 256
+   \   000005   758200       MOV     DPL,#0x0
+   \   000008   7583FF       MOV     DPH,#-0x1
+   \   00000B   12....       LCALL   ?ADD_XSTACK_DISP0_16
+    154          
+    155              
+    156              char cmd[256];
+    157              memset(cmd, 0, sizeof(cmd));
+   \   00000E                ; Setup parameters for call to function memset
+   \   00000E   75..00       MOV     ?V0 + 0,#0x0
+   \   000011   75..01       MOV     ?V0 + 1,#0x1
+   \   000014   78..         MOV     R0,#?V0 + 0
+   \   000016   12....       LCALL   ?PUSH_XSTACK_I_TWO
+   \   000019   7C00         MOV     R4,#0x0
+   \   00001B   7D00         MOV     R5,#0x0
+   \   00001D   7402         MOV     A,#0x2
+   \   00001F   12....       LCALL   ?XSTACK_DISP0_8
+   \   000022   12....       LCALL   ?Subroutine8 & 0xFFFF
+   \                     ??CrossCallReturnLabel_6:
+   \   000025   12....       LCALL   ?DEALLOC_XSTACK8
+    158              osal_delay(20);
+   \   000028                ; Setup parameters for call to function osal_delay
+   \   000028   7A14         MOV     R2,#0x14
+   \   00002A   7B00         MOV     R3,#0x0
+   \   00002C   12....       LCALL   ??osal_delay?relay
+    159              sprintf(cmd, "AT+MQTTPUB=0,\"$sys/eCBf6866Ij/ESP8266/thing/property/post\",\"{\\\"id\\\":\\\"123\\\"\\,\\\"params\\\":{\\\"HUMI\\\":{\\\"value\\\":%d}}}\",0,0\r\n", humishidu);
+   \   00002F                ; Setup parameters for call to function sprintf
+   \   00002F   90....       MOV     DPTR,#humishidu
+   \   000032   12....       LCALL   ?PUSH_XSTACK8_X_TWO
+   \   000035   7C..         MOV     R4,#`?<Constant "AT+MQTTPUB=0,\\"$sys/eC...">` & 0xff
+   \   000037   7D..         MOV     R5,#(`?<Constant "AT+MQTTPUB=0,\\"$sys/eC...">` >> 8) & 0xff
+   \   000039   80..         SJMP    ?Subroutine2
+    160              Uart1TX_Send_String((unsigned char *)cmd, strlen(cmd)); 
+    161              osal_delay(1500); 
+    162          }
+
+   \                                 In  segment BANKED_CODE, align 1, keep-with-next
+   \                     ?Subroutine2:
+   \   000000   7402         MOV     A,#0x2
+   \   000002   12....       LCALL   ?XSTACK_DISP0_8
+   \   000005   AA82         MOV     R2,DPL
+   \   000007   AB83         MOV     R3,DPH
+   \   000009   12....       LCALL   ??sprintf?relay
+   \   00000C   7402         MOV     A,#0x2
+   \   00000E   12....       LCALL   ?DEALLOC_XSTACK8
+   \   000011                ; Setup parameters for call to function Uart1TX_Send_String
+   \   000011                ; Setup parameters for call to function strlen
+   \   000011                ; Setup parameters for call to function Uart1TX_Send_String
+   \   000011                ; Setup parameters for call to function strlen
+   \   000011                ; Setup parameters for call to function Uart1TX_Send_String
+   \   000011                ; Setup parameters for call to function strlen
+   \   000011                REQUIRE ??Subroutine10_0
+   \   000011                ; // Fall through to label ??Subroutine10_0
+
+   \                                 In  segment BANKED_CODE, align 1, keep-with-next
+   \                     ??Subroutine10_0:
+   \   000000   85..82       MOV     DPL,?XSP + 0
+   \   000003   85..83       MOV     DPH,?XSP + 1
+   \   000006   AA82         MOV     R2,DPL
+   \   000008   AB83         MOV     R3,DPH
+   \   00000A   12....       LCALL   ??strlen?relay
+   \   00000D   EA           MOV     A,R2
+   \   00000E   FC           MOV     R4,A
+   \   00000F   EB           MOV     A,R3
+   \   000010   FD           MOV     R5,A
+   \   000011   85..82       MOV     DPL,?XSP + 0
+   \   000014   85..83       MOV     DPH,?XSP + 1
+   \   000017   AA82         MOV     R2,DPL
+   \   000019   AB83         MOV     R3,DPH
+   \   00001B   12....       LCALL   ?Subroutine4 & 0xFFFF
+   \                     ??CrossCallReturnLabel_15:
+   \   00001E   758200       MOV     DPL,#0x0
+   \   000021   758301       MOV     DPH,#0x1
+   \   000024   12....       LCALL   ?ADD_XSTACK_DISP0_16
+   \   000027   7F02         MOV     R7,#0x2
+   \   000029   02....       LJMP    ?BANKED_LEAVE_XDATA
+
+   \                                 In  segment BANKED_CODE, align 1, keep-with-next
+   \                     ?Subroutine8:
+   \   000000   AA82         MOV     R2,DPL
+   \   000002   AB83         MOV     R3,DPH
+   \   000004   12....       LCALL   ??memset?relay
+   \   000007   7402         MOV     A,#0x2
+   \   000009   22           RET
+    163          
+
+   \                                 In  segment BANKED_CODE, align 1, keep-with-next
+    164          void esp8266_send_temp(void) {
+   \                     esp8266_send_temp:
+   \   000000   74F6         MOV     A,#-0xa
+   \   000002   12....       LCALL   ?BANKED_ENTER_XDATA
+   \   000005                ; Saved register size: 10
+   \   000005                ; Auto size: 256
+   \   000005   758200       MOV     DPL,#0x0
+   \   000008   7583FF       MOV     DPH,#-0x1
+   \   00000B   12....       LCALL   ?ADD_XSTACK_DISP0_16
+    165          
+    166              
+    167              char cmd[256];
+    168              memset(cmd, 0, sizeof(cmd));
+   \   00000E                ; Setup parameters for call to function memset
+   \   00000E   75..00       MOV     ?V0 + 0,#0x0
+   \   000011   75..01       MOV     ?V0 + 1,#0x1
+   \   000014   78..         MOV     R0,#?V0 + 0
+   \   000016   12....       LCALL   ?PUSH_XSTACK_I_TWO
+   \   000019   7C00         MOV     R4,#0x0
+   \   00001B   7D00         MOV     R5,#0x0
+   \   00001D   7402         MOV     A,#0x2
+   \   00001F   12....       LCALL   ?XSTACK_DISP0_8
+   \   000022   12....       LCALL   ?Subroutine8 & 0xFFFF
+   \                     ??CrossCallReturnLabel_7:
+   \   000025   12....       LCALL   ?DEALLOC_XSTACK8
+    169              osal_delay(20);
+   \   000028                ; Setup parameters for call to function osal_delay
+   \   000028   7A14         MOV     R2,#0x14
+   \   00002A   7B00         MOV     R3,#0x0
+   \   00002C   12....       LCALL   ??osal_delay?relay
+    170              sprintf(cmd, "AT+MQTTPUB=0,\"$sys/eCBf6866Ij/ESP8266/thing/property/post\",\"{\\\"id\\\":\\\"123\\\"\\,\\\"params\\\":{\\\"TEMP\\\":{\\\"value\\\":%d}}}\",0,0\r\n", tempwendu);
+   \   00002F                ; Setup parameters for call to function sprintf
+   \   00002F   90....       MOV     DPTR,#tempwendu
+   \   000032   12....       LCALL   ?PUSH_XSTACK8_X_TWO
+   \   000035   7C..         MOV     R4,#`?<Constant "AT+MQTTPUB=0,\\"$sys/eC...">_1` & 0xff
+   \   000037   7D..         MOV     R5,#(`?<Constant "AT+MQTTPUB=0,\\"$sys/eC...">_1` >> 8) & 0xff
+   \   000039   80..         SJMP    ?Subroutine2
+    171              Uart1TX_Send_String((unsigned char *)cmd, strlen(cmd)); 
+    172              osal_delay(1500); 
+    173          }
+    174          
+
+   \                                 In  segment BANKED_CODE, align 1, keep-with-next
+    175          void esp8266_send_soil(void) {
+   \                     esp8266_send_soil:
+   \   000000   74F6         MOV     A,#-0xa
+   \   000002   12....       LCALL   ?BANKED_ENTER_XDATA
+   \   000005                ; Saved register size: 10
+   \   000005                ; Auto size: 256
+   \   000005   758200       MOV     DPL,#0x0
+   \   000008   7583FF       MOV     DPH,#-0x1
+   \   00000B   12....       LCALL   ?ADD_XSTACK_DISP0_16
+    176          
+    177              
+    178              char cmd[256];
+    179              memset(cmd, 0, sizeof(cmd));
+   \   00000E                ; Setup parameters for call to function memset
+   \   00000E   75..00       MOV     ?V0 + 0,#0x0
+   \   000011   75..01       MOV     ?V0 + 1,#0x1
+   \   000014   78..         MOV     R0,#?V0 + 0
+   \   000016   12....       LCALL   ?PUSH_XSTACK_I_TWO
+   \   000019   7C00         MOV     R4,#0x0
+   \   00001B   7D00         MOV     R5,#0x0
+   \   00001D   7402         MOV     A,#0x2
+   \   00001F   12....       LCALL   ?XSTACK_DISP0_8
+   \   000022   12....       LCALL   ?Subroutine8 & 0xFFFF
+   \                     ??CrossCallReturnLabel_8:
+   \   000025   12....       LCALL   ?DEALLOC_XSTACK8
+    180              osal_delay(20);
+   \   000028                ; Setup parameters for call to function osal_delay
+   \   000028   7A14         MOV     R2,#0x14
+   \   00002A   7B00         MOV     R3,#0x0
+   \   00002C   12....       LCALL   ??osal_delay?relay
+    181              sprintf(cmd, "AT+MQTTPUB=0,\"$sys/eCBf6866Ij/ESP8266/thing/property/post\",\"{\\\"id\\\":\\\"123\\\"\\,\\\"params\\\":{\\\"SOIL\\\":{\\\"value\\\":%d}}}\",0,0\r\n", soilshidu);
+   \   00002F                ; Setup parameters for call to function sprintf
+   \   00002F   90....       MOV     DPTR,#soilshidu
+   \   000032   12....       LCALL   ?PUSH_XSTACK8_X_TWO
+   \   000035   7C..         MOV     R4,#`?<Constant "AT+MQTTPUB=0,\\"$sys/eC...">_2` & 0xff
+   \   000037   7D..         MOV     R5,#(`?<Constant "AT+MQTTPUB=0,\\"$sys/eC...">_2` >> 8) & 0xff
+   \   000039                REQUIRE ?Subroutine2
+   \   000039                ; // Fall through to label ?Subroutine2
+    182              Uart1TX_Send_String((unsigned char *)cmd, strlen(cmd)); 
+    183              osal_delay(1500); 
+    184          }
+    185          
+    186          // –¬‘ˆ£∫∑¢ÀÕŒ¬ ™∂»¥´∏–∆˜‘⁄œﬂ◊¥Ã¨
+
+   \                                 In  segment BANKED_CODE, align 1, keep-with-next
+    187          void esp8266_send_th_online(bool online) {
+   \                     esp8266_send_th_online:
+   \   000000   74F6         MOV     A,#-0xa
+   \   000002   12....       LCALL   ?BANKED_ENTER_XDATA
+   \   000005                ; Saved register size: 10
+   \   000005                ; Auto size: 256
+   \   000005   758200       MOV     DPL,#0x0
+   \   000008   7583FF       MOV     DPH,#-0x1
+   \   00000B   12....       LCALL   ?ADD_XSTACK_DISP0_16
+   \   00000E   E9           MOV     A,R1
+   \   00000F   FE           MOV     R6,A
+    188              char cmd[256];
+    189              memset(cmd, 0, sizeof(cmd));
+   \   000010                ; Setup parameters for call to function memset
+   \   000010   75..00       MOV     ?V0 + 0,#0x0
+   \   000013   75..01       MOV     ?V0 + 1,#0x1
+   \   000016   78..         MOV     R0,#?V0 + 0
+   \   000018   12....       LCALL   ?PUSH_XSTACK_I_TWO
+   \   00001B   7C00         MOV     R4,#0x0
+   \   00001D   7D00         MOV     R5,#0x0
+   \   00001F   7402         MOV     A,#0x2
+   \   000021   12....       LCALL   ?XSTACK_DISP0_8
+   \   000024   12....       LCALL   ?Subroutine8 & 0xFFFF
+   \                     ??CrossCallReturnLabel_9:
+   \   000027   12....       LCALL   ?DEALLOC_XSTACK8
+    190              osal_delay(20);
+   \   00002A                ; Setup parameters for call to function osal_delay
+   \   00002A   7A14         MOV     R2,#0x14
+   \   00002C   7B00         MOV     R3,#0x0
+   \   00002E   12....       LCALL   ??osal_delay?relay
+    191              
+    192              if (online) {
+   \   000031   EE           MOV     A,R6
+   \   000032   6006         JZ      ??esp8266_send_th_online_0
+    193                  sprintf(cmd, "AT+MQTTPUB=0,\"$sys/eCBf6866Ij/ESP8266/thing/property/post\",\"{\\\"id\\\":\\\"123\\\"\\,\\\"params\\\":{\\\"TH_online\\\":{\\\"value\\\":true}}}\",0,0\r\n");
+   \   000034                ; Setup parameters for call to function sprintf
+   \   000034   7C..         MOV     R4,#`?<Constant "AT+MQTTPUB=0,\\"$sys/eC...">_3` & 0xff
+   \   000036   7D..         MOV     R5,#(`?<Constant "AT+MQTTPUB=0,\\"$sys/eC...">_3` >> 8) & 0xff
+   \   000038   8004         SJMP    ??esp8266_send_th_online_1
+    194              } else {
+    195                  sprintf(cmd, "AT+MQTTPUB=0,\"$sys/eCBf6866Ij/ESP8266/thing/property/post\",\"{\\\"id\\\":\\\"123\\\"\\,\\\"params\\\":{\\\"TH_online\\\":{\\\"value\\\":false}}}\",0,0\r\n");
+   \                     ??esp8266_send_th_online_0:
+   \   00003A                ; Setup parameters for call to function sprintf
+   \   00003A   7C..         MOV     R4,#`?<Constant "AT+MQTTPUB=0,\\"$sys/eC...">_4` & 0xff
+   \   00003C   7D..         MOV     R5,#(`?<Constant "AT+MQTTPUB=0,\\"$sys/eC...">_4` >> 8) & 0xff
+    196              }
+   \                     ??esp8266_send_th_online_1:
+   \   00003E                REQUIRE ?Subroutine3
+   \   00003E                ; // Fall through to label ?Subroutine3
+    197              
+    198              Uart1TX_Send_String((unsigned char *)cmd, strlen(cmd)); 
+    199              osal_delay(1500); 
+    200          }
+
+   \                                 In  segment BANKED_CODE, align 1, keep-with-next
+   \                     ?Subroutine3:
+   \   000000   85..82       MOV     DPL,?XSP + 0
+   \   000003   85..83       MOV     DPH,?XSP + 1
+   \   000006   AA82         MOV     R2,DPL
+   \   000008   AB83         MOV     R3,DPH
+   \   00000A   12....       LCALL   ??sprintf?relay
+   \   00000D                ; Setup parameters for call to function Uart1TX_Send_String
+   \   00000D                ; Setup parameters for call to function strlen
+   \   00000D                ; Setup parameters for call to function Uart1TX_Send_String
+   \   00000D                ; Setup parameters for call to function strlen
+   \   00000D   02....       LJMP    ??Subroutine10_0 & 0xFFFF
+    201          
+    202          // –¬‘ˆ£∫∑¢ÀÕÕ¡»¿ ™∂»¥´∏–∆˜‘⁄œﬂ◊¥Ã¨
+
+   \                                 In  segment BANKED_CODE, align 1, keep-with-next
+    203          void esp8266_send_s_online(bool online) {
+   \                     esp8266_send_s_online:
+   \   000000   74F6         MOV     A,#-0xa
+   \   000002   12....       LCALL   ?BANKED_ENTER_XDATA
+   \   000005                ; Saved register size: 10
+   \   000005                ; Auto size: 256
+   \   000005   758200       MOV     DPL,#0x0
+   \   000008   7583FF       MOV     DPH,#-0x1
+   \   00000B   12....       LCALL   ?ADD_XSTACK_DISP0_16
+   \   00000E   E9           MOV     A,R1
+   \   00000F   FE           MOV     R6,A
+    204              char cmd[256];
+    205              memset(cmd, 0, sizeof(cmd));
+   \   000010                ; Setup parameters for call to function memset
+   \   000010   75..00       MOV     ?V0 + 0,#0x0
+   \   000013   75..01       MOV     ?V0 + 1,#0x1
+   \   000016   78..         MOV     R0,#?V0 + 0
+   \   000018   12....       LCALL   ?PUSH_XSTACK_I_TWO
+   \   00001B   7C00         MOV     R4,#0x0
+   \   00001D   7D00         MOV     R5,#0x0
+   \   00001F   7402         MOV     A,#0x2
+   \   000021   12....       LCALL   ?XSTACK_DISP0_8
+   \   000024   12....       LCALL   ?Subroutine8 & 0xFFFF
+   \                     ??CrossCallReturnLabel_10:
+   \   000027   12....       LCALL   ?DEALLOC_XSTACK8
+    206              osal_delay(20);
+   \   00002A                ; Setup parameters for call to function osal_delay
+   \   00002A   7A14         MOV     R2,#0x14
+   \   00002C   7B00         MOV     R3,#0x0
+   \   00002E   12....       LCALL   ??osal_delay?relay
+    207              
+    208              if (online) {
+   \   000031   EE           MOV     A,R6
+   \   000032   6006         JZ      ??esp8266_send_s_online_0
+    209                  sprintf(cmd, "AT+MQTTPUB=0,\"$sys/eCBf6866Ij/ESP8266/thing/property/post\",\"{\\\"id\\\":\\\"123\\\"\\,\\\"params\\\":{\\\"S_online\\\":{\\\"value\\\":true}}}\",0,0\r\n");
+   \   000034                ; Setup parameters for call to function sprintf
+   \   000034   7C..         MOV     R4,#`?<Constant "AT+MQTTPUB=0,\\"$sys/eC...">_5` & 0xff
+   \   000036   7D..         MOV     R5,#(`?<Constant "AT+MQTTPUB=0,\\"$sys/eC...">_5` >> 8) & 0xff
+   \   000038   8004         SJMP    ??esp8266_send_s_online_1
+    210              } else {
+    211                  sprintf(cmd, "AT+MQTTPUB=0,\"$sys/eCBf6866Ij/ESP8266/thing/property/post\",\"{\\\"id\\\":\\\"123\\\"\\,\\\"params\\\":{\\\"S_online\\\":{\\\"value\\\":false}}}\",0,0\r\n");
+   \                     ??esp8266_send_s_online_0:
+   \   00003A                ; Setup parameters for call to function sprintf
+   \   00003A   7C..         MOV     R4,#`?<Constant "AT+MQTTPUB=0,\\"$sys/eC...">_6` & 0xff
+   \   00003C   7D..         MOV     R5,#(`?<Constant "AT+MQTTPUB=0,\\"$sys/eC...">_6` >> 8) & 0xff
+    212              }
+   \                     ??esp8266_send_s_online_1:
+   \   00003E   80..         SJMP    ?Subroutine3
+    213              
+    214              Uart1TX_Send_String((unsigned char *)cmd, strlen(cmd)); 
+    215              osal_delay(1500); 
+    216          }
+
+   \                                 In  segment XDATA_ID, align 1, keep-with-next
+   \                     `?<Initializer for s_count>`:
+   \   000000   6300         DW 99
+
+   \                                 In  segment BANK_RELAYS, align 1
+   \                     ??osal_delay?relay:
+   \   000000   12....       LCALL   ?BDISPATCH
+   \   000003   ......       DC24    osal_delay
+
+   \                                 In  segment BANK_RELAYS, align 1
+   \                     ??zclSampleSw_InitUart?relay:
+   \   000000   12....       LCALL   ?BDISPATCH
+   \   000003   ......       DC24    zclSampleSw_InitUart
+
+   \                                 In  segment BANK_RELAYS, align 1
+   \                     ??zclSampleSw_UartCB0?relay:
+   \   000000   12....       LCALL   ?BDISPATCH
+   \   000003   ......       DC24    zclSampleSw_UartCB0
+
+   \                                 In  segment BANK_RELAYS, align 1
+   \                     ??WiFi_InitUART1?relay:
+   \   000000   12....       LCALL   ?BDISPATCH
+   \   000003   ......       DC24    WiFi_InitUART1
+
+   \                                 In  segment BANK_RELAYS, align 1
+   \                     ??zclSampleSw_UartCB1?relay:
+   \   000000   12....       LCALL   ?BDISPATCH
+   \   000003   ......       DC24    zclSampleSw_UartCB1
+
+   \                                 In  segment BANK_RELAYS, align 1
+   \                     ??Uart1TX_Send_String?relay:
+   \   000000   12....       LCALL   ?BDISPATCH
+   \   000003   ......       DC24    Uart1TX_Send_String
+
+   \                                 In  segment BANK_RELAYS, align 1
+   \                     ??Connect?relay:
+   \   000000   12....       LCALL   ?BDISPATCH
+   \   000003   ......       DC24    Connect
+
+   \                                 In  segment BANK_RELAYS, align 1
+   \                     ??WiFi_ConnectToAP?relay:
+   \   000000   12....       LCALL   ?BDISPATCH
+   \   000003   ......       DC24    WiFi_ConnectToAP
+
+   \                                 In  segment BANK_RELAYS, align 1
+   \                     ??esp8266_send_humi?relay:
+   \   000000   12....       LCALL   ?BDISPATCH
+   \   000003   ......       DC24    esp8266_send_humi
+
+   \                                 In  segment BANK_RELAYS, align 1
+   \                     ??esp8266_send_temp?relay:
+   \   000000   12....       LCALL   ?BDISPATCH
+   \   000003   ......       DC24    esp8266_send_temp
+
+   \                                 In  segment BANK_RELAYS, align 1
+   \                     ??esp8266_send_soil?relay:
+   \   000000   12....       LCALL   ?BDISPATCH
+   \   000003   ......       DC24    esp8266_send_soil
+
+   \                                 In  segment BANK_RELAYS, align 1
+   \                     ??esp8266_send_th_online?relay:
+   \   000000   12....       LCALL   ?BDISPATCH
+   \   000003   ......       DC24    esp8266_send_th_online
+
+   \                                 In  segment BANK_RELAYS, align 1
+   \                     ??esp8266_send_s_online?relay:
+   \   000000   12....       LCALL   ?BDISPATCH
+   \   000003   ......       DC24    esp8266_send_s_online
+
+   \                                 In  segment XDATA_ROM_C, align 1
+   \                     `?<Constant "AT+CWMODE=1\\r\\n">`:
+   \   000000   41542B43     DB "AT+CWMODE=1\015\012"
+   \            574D4F44
+   \            453D310D
+   \            0A00    
+
+   \                                 In  segment XDATA_ROM_C, align 1
+   \                     `?<Constant "AT+CIPMUX=0\\r\\n">`:
+   \   000000   41542B43     DB "AT+CIPMUX=0\015\012"
+   \            49504D55
+   \            583D300D
+   \            0A00    
+
+   \                                 In  segment XDATA_ROM_C, align 1
+   \                     `?<Constant "AT+CWJAP=\\"chx\\",\\"12345...">`:
+   \   000000   41542B43     DB "AT+CWJAP=\"chx\",\"12345678\"\015\012"
+   \            574A4150
+   \            3D226368
+   \            78222C22
+   \            31323334
+   \            35363738
+   \            220D0A00
+
+   \                                 In  segment XDATA_ROM_C, align 1
+   \                     `?<Constant "AT+CIPSTART=\\"TCP\\",\\"18...">`:
+   \   000000   41542B43     DB "AT+CIPSTART=\"TCP\",\"183.230.40.96\",1883\015\012"
+   \            49505354
+   \            4152543D
+   \            22544350
+   \            222C2231
+   \            38332E32
+   \            33302E34
+   \            302E3936
+   \            222C3138
+   \            38330D0A
+   \            00      
+
+   \                                 In  segment XDATA_ROM_C, align 1
+   \                     `?<Constant "AT+MQTTUSERCFG=0,1,\\"E...">`:
+   \   000000   41542B4D     DB 41H, 54H, 2BH, 4DH, 51H, 54H, 54H, 55H
+   \            51545455
+   \   000008   53455243     DB 53H, 45H, 52H, 43H, 46H, 47H, 3DH, 30H
+   \            46473D30
+   \   000010   2C312C22     DB 2CH, 31H, 2CH, 22H, 45H, 53H, 50H, 38H
+   \            45535038
+   \   000018   32363622     DB 32H, 36H, 36H, 22H, 2CH, 22H, 65H, 43H
+   \            2C226543
+   \   000020   42663638     DB 42H, 66H, 36H, 38H, 36H, 36H, 49H, 6AH
+   \            3636496A
+   \   000028   222C2276     DB 22H, 2CH, 22H, 76H, 65H, 72H, 73H, 69H
+   \            65727369
+   \   000030   6F6E3D32     DB 6FH, 6EH, 3DH, 32H, 30H, 31H, 38H, 2DH
+   \            3031382D
+   \   000038   31302D33     DB 31H, 30H, 2DH, 33H, 31H, 26H, 72H, 65H
+   \            31267265
+   \   000040   733D7072     DB 73H, 3DH, 70H, 72H, 6FH, 64H, 75H, 63H
+   \            6F647563
+   \   000048   74732532     DB 74H, 73H, 25H, 32H, 46H, 65H, 43H, 42H
+   \            46654342
+   \   000050   66363836     DB 66H, 36H, 38H, 36H, 36H, 49H, 6AH, 25H
+   \            36496A25
+   \   000058   32466465     DB 32H, 46H, 64H, 65H, 76H, 69H, 63H, 65H
+   \            76696365
+   \   000060   73253246     DB 73H, 25H, 32H, 46H, 45H, 53H, 50H, 38H
+   \            45535038
+   \   000068   32363626     DB 32H, 36H, 36H, 26H, 65H, 74H, 3DH, 31H
+   \            65743D31
+   \   000070   39313936     DB 39H, 31H, 39H, 36H, 39H, 30H, 36H, 33H
+   \            39303633
+   \   000078   39266D65     DB 39H, 26H, 6DH, 65H, 74H, 68H, 6FH, 64H
+   \            74686F64
+   \   000080   3D736861     DB 3DH, 73H, 68H, 61H, 31H, 26H, 73H, 69H
+   \            31267369
+   \   000088   676E3D51     DB 67H, 6EH, 3DH, 51H, 66H, 6FH, 25H, 32H
+   \            666F2532
+   \   000090   42327025     DB 42H, 32H, 70H, 25H, 32H, 46H, 36H, 5AH
+   \            3246365A
+   \   000098   39375950     DB 39H, 37H, 59H, 50H, 30H, 35H, 52H, 64H
+   \            30355264
+   \   0000A0   30446744     DB 30H, 44H, 67H, 44H, 7AH, 6EH, 30H, 6CH
+   \            7A6E306C
+   \   0000A8   6A6B2533     DB 6AH, 6BH, 25H, 33H, 44H, 22H, 2CH, 30H
+   \            44222C30
+   \   0000B0   2C302C22     DB 2CH, 30H, 2CH, 22H, 22H, 0DH, 0AH, 0
+   \            220D0A00
+
+   \                                 In  segment XDATA_ROM_C, align 1
+   \                     `?<Constant "AT+MQTTCONN=0,\\"183.23...">`:
+   \   000000   41542B4D     DB "AT+MQTTCONN=0,\"183.230.40.96\",1883,1\015\012"
+   \            51545443
+   \            4F4E4E3D
+   \            302C2231
+   \            38332E32
+   \            33302E34
+   \            302E3936
+   \            222C3138
+   \            38332C31
+   \            0D0A00  
+
+   \                                 In  segment XDATA_ROM_C, align 1
+   \                     `?<Constant "AT+MQTTSUB=0,\\"$sys/eC...">`:
+   \   000000   41542B4D     DB 41H, 54H, 2BH, 4DH, 51H, 54H, 54H, 53H
+   \            51545453
+   \   000008   55423D30     DB 55H, 42H, 3DH, 30H, 2CH, 22H, 24H, 73H
+   \            2C222473
+   \   000010   79732F65     DB 79H, 73H, 2FH, 65H, 43H, 42H, 66H, 36H
+   \            43426636
+   \   000018   38363649     DB 38H, 36H, 36H, 49H, 6AH, 2FH, 45H, 53H
+   \            6A2F4553
+   \   000020   50383236     DB 50H, 38H, 32H, 36H, 36H, 2FH, 74H, 68H
+   \            362F7468
+   \   000028   696E672F     DB 69H, 6EH, 67H, 2FH, 70H, 72H, 6FH, 70H
+   \            70726F70
+   \   000030   65727479     DB 65H, 72H, 74H, 79H, 2FH, 70H, 6FH, 73H
+   \            2F706F73
+   \   000038   742F7265     DB 74H, 2FH, 72H, 65H, 70H, 6CH, 79H, 22H
+   \            706C7922
+   \   000040   2C310D0A     DB 2CH, 31H, 0DH, 0AH, 0
+   \            00      
+
+   \                                 In  segment XDATA_ROM_C, align 1
+   \                     `?<Constant "AT+MQTTPUB=0,\\"$sys/eC...">`:
+   \   000000   41542B4D     DB 41H, 54H, 2BH, 4DH, 51H, 54H, 54H, 50H
+   \            51545450
+   \   000008   55423D30     DB 55H, 42H, 3DH, 30H, 2CH, 22H, 24H, 73H
+   \            2C222473
+   \   000010   79732F65     DB 79H, 73H, 2FH, 65H, 43H, 42H, 66H, 36H
+   \            43426636
+   \   000018   38363649     DB 38H, 36H, 36H, 49H, 6AH, 2FH, 45H, 53H
+   \            6A2F4553
+   \   000020   50383236     DB 50H, 38H, 32H, 36H, 36H, 2FH, 74H, 68H
+   \            362F7468
+   \   000028   696E672F     DB 69H, 6EH, 67H, 2FH, 70H, 72H, 6FH, 70H
+   \            70726F70
+   \   000030   65727479     DB 65H, 72H, 74H, 79H, 2FH, 70H, 6FH, 73H
+   \            2F706F73
+   \   000038   74222C22     DB 74H, 22H, 2CH, 22H, 7BH, 5CH, 22H, 69H
+   \            7B5C2269
+   \   000040   645C223A     DB 64H, 5CH, 22H, 3AH, 5CH, 22H, 31H, 32H
+   \            5C223132
+   \   000048   335C225C     DB 33H, 5CH, 22H, 5CH, 2CH, 5CH, 22H, 70H
+   \            2C5C2270
+   \   000050   6172616D     DB 61H, 72H, 61H, 6DH, 73H, 5CH, 22H, 3AH
+   \            735C223A
+   \   000058   7B5C2248     DB 7BH, 5CH, 22H, 48H, 55H, 4DH, 49H, 5CH
+   \            554D495C
+   \   000060   223A7B5C     DB 22H, 3AH, 7BH, 5CH, 22H, 76H, 61H, 6CH
+   \            2276616C
+   \   000068   75655C22     DB 75H, 65H, 5CH, 22H, 3AH, 25H, 64H, 7DH
+   \            3A25647D
+   \   000070   7D7D222C     DB 7DH, 7DH, 22H, 2CH, 30H, 2CH, 30H, 0DH
+   \            302C300D
+   \   000078   0A00         DB 0AH, 0
+
+   \                                 In  segment XDATA_ROM_C, align 1
+   \                     `?<Constant "AT+MQTTPUB=0,\\"$sys/eC...">_1`:
+   \   000000   41542B4D     DB 41H, 54H, 2BH, 4DH, 51H, 54H, 54H, 50H
+   \            51545450
+   \   000008   55423D30     DB 55H, 42H, 3DH, 30H, 2CH, 22H, 24H, 73H
+   \            2C222473
+   \   000010   79732F65     DB 79H, 73H, 2FH, 65H, 43H, 42H, 66H, 36H
+   \            43426636
+   \   000018   38363649     DB 38H, 36H, 36H, 49H, 6AH, 2FH, 45H, 53H
+   \            6A2F4553
+   \   000020   50383236     DB 50H, 38H, 32H, 36H, 36H, 2FH, 74H, 68H
+   \            362F7468
+   \   000028   696E672F     DB 69H, 6EH, 67H, 2FH, 70H, 72H, 6FH, 70H
+   \            70726F70
+   \   000030   65727479     DB 65H, 72H, 74H, 79H, 2FH, 70H, 6FH, 73H
+   \            2F706F73
+   \   000038   74222C22     DB 74H, 22H, 2CH, 22H, 7BH, 5CH, 22H, 69H
+   \            7B5C2269
+   \   000040   645C223A     DB 64H, 5CH, 22H, 3AH, 5CH, 22H, 31H, 32H
+   \            5C223132
+   \   000048   335C225C     DB 33H, 5CH, 22H, 5CH, 2CH, 5CH, 22H, 70H
+   \            2C5C2270
+   \   000050   6172616D     DB 61H, 72H, 61H, 6DH, 73H, 5CH, 22H, 3AH
+   \            735C223A
+   \   000058   7B5C2254     DB 7BH, 5CH, 22H, 54H, 45H, 4DH, 50H, 5CH
+   \            454D505C
+   \   000060   223A7B5C     DB 22H, 3AH, 7BH, 5CH, 22H, 76H, 61H, 6CH
+   \            2276616C
+   \   000068   75655C22     DB 75H, 65H, 5CH, 22H, 3AH, 25H, 64H, 7DH
+   \            3A25647D
+   \   000070   7D7D222C     DB 7DH, 7DH, 22H, 2CH, 30H, 2CH, 30H, 0DH
+   \            302C300D
+   \   000078   0A00         DB 0AH, 0
+
+   \                                 In  segment XDATA_ROM_C, align 1
+   \                     `?<Constant "AT+MQTTPUB=0,\\"$sys/eC...">_2`:
+   \   000000   41542B4D     DB 41H, 54H, 2BH, 4DH, 51H, 54H, 54H, 50H
+   \            51545450
+   \   000008   55423D30     DB 55H, 42H, 3DH, 30H, 2CH, 22H, 24H, 73H
+   \            2C222473
+   \   000010   79732F65     DB 79H, 73H, 2FH, 65H, 43H, 42H, 66H, 36H
+   \            43426636
+   \   000018   38363649     DB 38H, 36H, 36H, 49H, 6AH, 2FH, 45H, 53H
+   \            6A2F4553
+   \   000020   50383236     DB 50H, 38H, 32H, 36H, 36H, 2FH, 74H, 68H
+   \            362F7468
+   \   000028   696E672F     DB 69H, 6EH, 67H, 2FH, 70H, 72H, 6FH, 70H
+   \            70726F70
+   \   000030   65727479     DB 65H, 72H, 74H, 79H, 2FH, 70H, 6FH, 73H
+   \            2F706F73
+   \   000038   74222C22     DB 74H, 22H, 2CH, 22H, 7BH, 5CH, 22H, 69H
+   \            7B5C2269
+   \   000040   645C223A     DB 64H, 5CH, 22H, 3AH, 5CH, 22H, 31H, 32H
+   \            5C223132
+   \   000048   335C225C     DB 33H, 5CH, 22H, 5CH, 2CH, 5CH, 22H, 70H
+   \            2C5C2270
+   \   000050   6172616D     DB 61H, 72H, 61H, 6DH, 73H, 5CH, 22H, 3AH
+   \            735C223A
+   \   000058   7B5C2253     DB 7BH, 5CH, 22H, 53H, 4FH, 49H, 4CH, 5CH
+   \            4F494C5C
+   \   000060   223A7B5C     DB 22H, 3AH, 7BH, 5CH, 22H, 76H, 61H, 6CH
+   \            2276616C
+   \   000068   75655C22     DB 75H, 65H, 5CH, 22H, 3AH, 25H, 64H, 7DH
+   \            3A25647D
+   \   000070   7D7D222C     DB 7DH, 7DH, 22H, 2CH, 30H, 2CH, 30H, 0DH
+   \            302C300D
+   \   000078   0A00         DB 0AH, 0
+
+   \                                 In  segment XDATA_ROM_C, align 1
+   \                     `?<Constant "AT+MQTTPUB=0,\\"$sys/eC...">_3`:
+   \   000000   41542B4D     DB 41H, 54H, 2BH, 4DH, 51H, 54H, 54H, 50H
+   \            51545450
+   \   000008   55423D30     DB 55H, 42H, 3DH, 30H, 2CH, 22H, 24H, 73H
+   \            2C222473
+   \   000010   79732F65     DB 79H, 73H, 2FH, 65H, 43H, 42H, 66H, 36H
+   \            43426636
+   \   000018   38363649     DB 38H, 36H, 36H, 49H, 6AH, 2FH, 45H, 53H
+   \            6A2F4553
+   \   000020   50383236     DB 50H, 38H, 32H, 36H, 36H, 2FH, 74H, 68H
+   \            362F7468
+   \   000028   696E672F     DB 69H, 6EH, 67H, 2FH, 70H, 72H, 6FH, 70H
+   \            70726F70
+   \   000030   65727479     DB 65H, 72H, 74H, 79H, 2FH, 70H, 6FH, 73H
+   \            2F706F73
+   \   000038   74222C22     DB 74H, 22H, 2CH, 22H, 7BH, 5CH, 22H, 69H
+   \            7B5C2269
+   \   000040   645C223A     DB 64H, 5CH, 22H, 3AH, 5CH, 22H, 31H, 32H
+   \            5C223132
+   \   000048   335C225C     DB 33H, 5CH, 22H, 5CH, 2CH, 5CH, 22H, 70H
+   \            2C5C2270
+   \   000050   6172616D     DB 61H, 72H, 61H, 6DH, 73H, 5CH, 22H, 3AH
+   \            735C223A
+   \   000058   7B5C2254     DB 7BH, 5CH, 22H, 54H, 48H, 5FH, 6FH, 6EH
+   \            485F6F6E
+   \   000060   6C696E65     DB 6CH, 69H, 6EH, 65H, 5CH, 22H, 3AH, 7BH
+   \            5C223A7B
+   \   000068   5C227661     DB 5CH, 22H, 76H, 61H, 6CH, 75H, 65H, 5CH
+   \            6C75655C
+   \   000070   223A7472     DB 22H, 3AH, 74H, 72H, 75H, 65H, 7DH, 7DH
+   \            75657D7D
+   \   000078   7D222C30     DB 7DH, 22H, 2CH, 30H, 2CH, 30H, 0DH, 0AH
+   \            2C300D0A
+   \   000080   00           DB 0
+
+   \                                 In  segment XDATA_ROM_C, align 1
+   \                     `?<Constant "AT+MQTTPUB=0,\\"$sys/eC...">_4`:
+   \   000000   41542B4D     DB 41H, 54H, 2BH, 4DH, 51H, 54H, 54H, 50H
+   \            51545450
+   \   000008   55423D30     DB 55H, 42H, 3DH, 30H, 2CH, 22H, 24H, 73H
+   \            2C222473
+   \   000010   79732F65     DB 79H, 73H, 2FH, 65H, 43H, 42H, 66H, 36H
+   \            43426636
+   \   000018   38363649     DB 38H, 36H, 36H, 49H, 6AH, 2FH, 45H, 53H
+   \            6A2F4553
+   \   000020   50383236     DB 50H, 38H, 32H, 36H, 36H, 2FH, 74H, 68H
+   \            362F7468
+   \   000028   696E672F     DB 69H, 6EH, 67H, 2FH, 70H, 72H, 6FH, 70H
+   \            70726F70
+   \   000030   65727479     DB 65H, 72H, 74H, 79H, 2FH, 70H, 6FH, 73H
+   \            2F706F73
+   \   000038   74222C22     DB 74H, 22H, 2CH, 22H, 7BH, 5CH, 22H, 69H
+   \            7B5C2269
+   \   000040   645C223A     DB 64H, 5CH, 22H, 3AH, 5CH, 22H, 31H, 32H
+   \            5C223132
+   \   000048   335C225C     DB 33H, 5CH, 22H, 5CH, 2CH, 5CH, 22H, 70H
+   \            2C5C2270
+   \   000050   6172616D     DB 61H, 72H, 61H, 6DH, 73H, 5CH, 22H, 3AH
+   \            735C223A
+   \   000058   7B5C2254     DB 7BH, 5CH, 22H, 54H, 48H, 5FH, 6FH, 6EH
+   \            485F6F6E
+   \   000060   6C696E65     DB 6CH, 69H, 6EH, 65H, 5CH, 22H, 3AH, 7BH
+   \            5C223A7B
+   \   000068   5C227661     DB 5CH, 22H, 76H, 61H, 6CH, 75H, 65H, 5CH
+   \            6C75655C
+   \   000070   223A6661     DB 22H, 3AH, 66H, 61H, 6CH, 73H, 65H, 7DH
+   \            6C73657D
+   \   000078   7D7D222C     DB 7DH, 7DH, 22H, 2CH, 30H, 2CH, 30H, 0DH
+   \            302C300D
+   \   000080   0A00         DB 0AH, 0
+
+   \                                 In  segment XDATA_ROM_C, align 1
+   \                     `?<Constant "AT+MQTTPUB=0,\\"$sys/eC...">_5`:
+   \   000000   41542B4D     DB 41H, 54H, 2BH, 4DH, 51H, 54H, 54H, 50H
+   \            51545450
+   \   000008   55423D30     DB 55H, 42H, 3DH, 30H, 2CH, 22H, 24H, 73H
+   \            2C222473
+   \   000010   79732F65     DB 79H, 73H, 2FH, 65H, 43H, 42H, 66H, 36H
+   \            43426636
+   \   000018   38363649     DB 38H, 36H, 36H, 49H, 6AH, 2FH, 45H, 53H
+   \            6A2F4553
+   \   000020   50383236     DB 50H, 38H, 32H, 36H, 36H, 2FH, 74H, 68H
+   \            362F7468
+   \   000028   696E672F     DB 69H, 6EH, 67H, 2FH, 70H, 72H, 6FH, 70H
+   \            70726F70
+   \   000030   65727479     DB 65H, 72H, 74H, 79H, 2FH, 70H, 6FH, 73H
+   \            2F706F73
+   \   000038   74222C22     DB 74H, 22H, 2CH, 22H, 7BH, 5CH, 22H, 69H
+   \            7B5C2269
+   \   000040   645C223A     DB 64H, 5CH, 22H, 3AH, 5CH, 22H, 31H, 32H
+   \            5C223132
+   \   000048   335C225C     DB 33H, 5CH, 22H, 5CH, 2CH, 5CH, 22H, 70H
+   \            2C5C2270
+   \   000050   6172616D     DB 61H, 72H, 61H, 6DH, 73H, 5CH, 22H, 3AH
+   \            735C223A
+   \   000058   7B5C2253     DB 7BH, 5CH, 22H, 53H, 5FH, 6FH, 6EH, 6CH
+   \            5F6F6E6C
+   \   000060   696E655C     DB 69H, 6EH, 65H, 5CH, 22H, 3AH, 7BH, 5CH
+   \            223A7B5C
+   \   000068   2276616C     DB 22H, 76H, 61H, 6CH, 75H, 65H, 5CH, 22H
+   \            75655C22
+   \   000070   3A747275     DB 3AH, 74H, 72H, 75H, 65H, 7DH, 7DH, 7DH
+   \            657D7D7D
+   \   000078   222C302C     DB 22H, 2CH, 30H, 2CH, 30H, 0DH, 0AH, 0
+   \            300D0A00
+
+   \                                 In  segment XDATA_ROM_C, align 1
+   \                     `?<Constant "AT+MQTTPUB=0,\\"$sys/eC...">_6`:
+   \   000000   41542B4D     DB 41H, 54H, 2BH, 4DH, 51H, 54H, 54H, 50H
+   \            51545450
+   \   000008   55423D30     DB 55H, 42H, 3DH, 30H, 2CH, 22H, 24H, 73H
+   \            2C222473
+   \   000010   79732F65     DB 79H, 73H, 2FH, 65H, 43H, 42H, 66H, 36H
+   \            43426636
+   \   000018   38363649     DB 38H, 36H, 36H, 49H, 6AH, 2FH, 45H, 53H
+   \            6A2F4553
+   \   000020   50383236     DB 50H, 38H, 32H, 36H, 36H, 2FH, 74H, 68H
+   \            362F7468
+   \   000028   696E672F     DB 69H, 6EH, 67H, 2FH, 70H, 72H, 6FH, 70H
+   \            70726F70
+   \   000030   65727479     DB 65H, 72H, 74H, 79H, 2FH, 70H, 6FH, 73H
+   \            2F706F73
+   \   000038   74222C22     DB 74H, 22H, 2CH, 22H, 7BH, 5CH, 22H, 69H
+   \            7B5C2269
+   \   000040   645C223A     DB 64H, 5CH, 22H, 3AH, 5CH, 22H, 31H, 32H
+   \            5C223132
+   \   000048   335C225C     DB 33H, 5CH, 22H, 5CH, 2CH, 5CH, 22H, 70H
+   \            2C5C2270
+   \   000050   6172616D     DB 61H, 72H, 61H, 6DH, 73H, 5CH, 22H, 3AH
+   \            735C223A
+   \   000058   7B5C2253     DB 7BH, 5CH, 22H, 53H, 5FH, 6FH, 6EH, 6CH
+   \            5F6F6E6C
+   \   000060   696E655C     DB 69H, 6EH, 65H, 5CH, 22H, 3AH, 7BH, 5CH
+   \            223A7B5C
+   \   000068   2276616C     DB 22H, 76H, 61H, 6CH, 75H, 65H, 5CH, 22H
+   \            75655C22
+   \   000070   3A66616C     DB 3AH, 66H, 61H, 6CH, 73H, 65H, 7DH, 7DH
+   \            73657D7D
+   \   000078   7D222C30     DB 7DH, 22H, 2CH, 30H, 2CH, 30H, 0DH, 0AH
+   \            2C300D0A
+   \   000080   00           DB 0
+
+   Maximum stack usage in bytes:
+
+     Function                  ISTACK PSTACK XSTACK
+     --------                  ------ ------ ------
+     Connect                       2      0      0
+       -> Uart1TX_Send_String      4      0      0
+       -> osal_delay               4      0      0
+       -> Uart1TX_Send_String      4      0      0
+       -> osal_delay               4      0      0
+       -> Uart1TX_Send_String      4      0      0
+       -> osal_delay               4      0      0
+       -> Uart1TX_Send_String      4      0      0
+       -> osal_delay               4      0      0
+       -> Uart1TX_Send_String      4      0      0
+       -> osal_delay               4      0      0
+       -> Uart1TX_Send_String      4      0      0
+       -> osal_delay               4      0      0
+       -> Uart1TX_Send_String      4      0      0
+       -> osal_delay               4      0      0
+     Uart1TX_Send_String           0      0    275
+     WiFi_ConnectToAP              2      0      0
+       -> zclSampleSw_InitUart     4      0      0
+       -> WiFi_InitUART1           4      0      0
+       -> Connect                  4      0      0
+     WiFi_InitUART1                2      0     29
+       -> HalUARTOpen              4      0     58
+     esp8266_send_humi             0      0    268
+       -> memset                   0      0    536
+       -> osal_delay               0      0    532
+       -> sprintf                  0      0    536
+       -> strlen                   0      0    532
+       -> Uart1TX_Send_String      0      0    532
+       -> osal_delay               0      0    532
+     esp8266_send_s_online         0      0    268
+       -> memset                   0      0    536
+       -> osal_delay               0      0    532
+       -> sprintf                  0      0    532
+       -> sprintf                  0      0    532
+       -> strlen                   0      0    532
+       -> Uart1TX_Send_String      0      0    532
+       -> osal_delay               0      0    532
+     esp8266_send_soil             0      0    268
+       -> memset                   0      0    536
+       -> osal_delay               0      0    532
+       -> sprintf                  0      0    536
+       -> strlen                   0      0    532
+       -> Uart1TX_Send_String      0      0    532
+       -> osal_delay               0      0    532
+     esp8266_send_temp             0      0    268
+       -> memset                   0      0    536
+       -> osal_delay               0      0    532
+       -> sprintf                  0      0    536
+       -> strlen                   0      0    532
+       -> Uart1TX_Send_String      0      0    532
+       -> osal_delay               0      0    532
+     esp8266_send_th_online        0      0    268
+       -> memset                   0      0    536
+       -> osal_delay               0      0    532
+       -> sprintf                  0      0    532
+       -> sprintf                  0      0    532
+       -> strlen                   0      0    532
+       -> Uart1TX_Send_String      0      0    532
+       -> osal_delay               0      0    532
+     osal_delay                    0      0    275
+       -> Onboard_wait             0      0     18
+     zclSampleSw_InitUart          2      0     29
+       -> HalUARTOpen              4      0     58
+     zclSampleSw_UartCB0           0      0      9
+       -> Hal_UART_RxBufLen        0      0     18
+       -> HalUARTRead              0      0     18
+       -> HalUARTWrite             0      0     18
+     zclSampleSw_UartCB1           0      0      9
+       -> Hal_UART_RxBufLen        0      0     18
+       -> HalUARTRead              0      0     18
+       -> HalUARTWrite             0      0     18
+
+
+   Segment part sizes:
+
+     Function/Label                            Bytes
+     --------------                            -----
+     P0INP                                        1
+     _A_IRCON2                                    1
+     PERCFG                                       1
+     P0SEL                                        1
+     _A_U1CSR                                     1
+     U1DBUF                                       1
+     U1BAUD                                       1
+     U1GCR                                        1
+     P0DIR                                        1
+     RX_BUFFER                                   20
+     osal_delay                                  37
+     ?Subroutine0                                 5
+     rx_buf                                     200
+     zclSampleSw_InitUart                        94
+     ?Subroutine6                                12
+     ?Subroutine1                                 8
+     ??Subroutine9_0                              7
+     zclSampleSw_UartCB0                         33
+     ?Subroutine5                                17
+     WiFi_InitUART1                             121
+     zclSampleSw_UartCB1                         42
+     s_count                                      2
+     Uart1TX_Send_String                         51
+     Connect                                     90
+     ?Subroutine7                                11
+     ?Subroutine4                                11
+     WiFi_ConnectToAP                            15
+     esp8266_send_humi                           59
+     ?Subroutine2                                17
+     ??Subroutine10_0                            44
+     ?Subroutine8                                10
+     esp8266_send_temp                           59
+     esp8266_send_soil                           57
+     esp8266_send_th_online                      62
+     ?Subroutine3                                16
+     esp8266_send_s_online                       64
+     ?<Initializer for s_count>                   2
+     ??osal_delay?relay                           6
+     ??zclSampleSw_InitUart?relay                 6
+     ??zclSampleSw_UartCB0?relay                  6
+     ??WiFi_InitUART1?relay                       6
+     ??zclSampleSw_UartCB1?relay                  6
+     ??Uart1TX_Send_String?relay                  6
+     ??Connect?relay                              6
+     ??WiFi_ConnectToAP?relay                     6
+     ??esp8266_send_humi?relay                    6
+     ??esp8266_send_temp?relay                    6
+     ??esp8266_send_soil?relay                    6
+     ??esp8266_send_th_online?relay               6
+     ??esp8266_send_s_online?relay                6
+     ?<Constant "AT+CWMODE=1\r\n">               14
+     ?<Constant "AT+CIPMUX=0\r\n">               14
+     ?<Constant "AT+CWJAP=\"chx\",\"12345...">   28
+     ?<Constant "AT+CIPSTART=\"TCP\",\"18...">   41
+     ?<Constant "AT+MQTTUSERCFG=0,1,\"E...">    184
+     ?<Constant "AT+MQTTCONN=0,\"183.23...">     39
+     ?<Constant "AT+MQTTSUB=0,\"$sys/eC...">     69
+     ?<Constant "AT+MQTTPUB=0,\"$sys/eC...">    122
+     ?<Constant "AT+MQTTPUB=0,\"$sys/eC...">_1  122
+     ?<Constant "AT+MQTTPUB=0,\"$sys/eC...">_2  122
+     ?<Constant "AT+MQTTPUB=0,\"$sys/eC...">_3  129
+     ?<Constant "AT+MQTTPUB=0,\"$sys/eC...">_4  130
+     ?<Constant "AT+MQTTPUB=0,\"$sys/eC...">_5  128
+     ?<Constant "AT+MQTTPUB=0,\"$sys/eC...">_6  129
+
+ 
+   942 bytes in segment BANKED_CODE
+    78 bytes in segment BANK_RELAYS
+     9 bytes in segment SFR_AN
+     2 bytes in segment XDATA_I
+     2 bytes in segment XDATA_ID
+ 1 271 bytes in segment XDATA_ROM_C
+   220 bytes in segment XDATA_Z
+ 
+ 1 022 bytes of CODE  memory
+ 1 271 bytes of CONST memory
+     0 bytes of DATA  memory (+ 9 bytes shared)
+   222 bytes of XDATA memory
+
+Errors: none
+Warnings: none
